@@ -1,0 +1,1855 @@
+{
+  "prd_version": "1.0.0",
+  "status": "implementation_ready",
+  "product": {
+    "name": "CareerGuide",
+    "tagline": "Understand your options. Build your next step.",
+    "type": "AI Career Guidance Platform",
+    "primary_interface": "Conversational Career Guidance Chatbot",
+    "hackathon": {
+      "organization": "Cognizant",
+      "program": "CTS NPN Hackathon",
+      "use_case_number": 9,
+      "use_case_name": "Career Guidance Chatbot",
+      "category": "NLP Chatbots"
+    },
+    "primary_objective": "Help students discover suitable career paths, understand why those paths fit their profile, identify skill gaps, understand the health and evolution of their existing skills, explore careers independently, and build actionable learning roadmaps through a production-grade conversational experience."
+  },
+  "source_requirements": {
+    "primary_source": "Cognizant Hackathon Approach August 2026 presentation",
+    "required_inputs": [
+      "Branch or Department",
+      "Skills",
+      "Areas of Interest"
+    ],
+    "required_outputs": [
+      "Recommended career options",
+      "Skills to learn",
+      "Suggested certifications",
+      "Suggested courses",
+      "Possible job roles"
+    ],
+    "example_from_source": {
+      "input": "CSE student with Python and SQL skills interested in Data Science",
+      "expected_direction": "Data Analytics",
+      "example_roles": [
+        "Data Analyst",
+        "Business Analyst",
+        "BI Developer"
+      ]
+    },
+    "evaluation_dimensions": [
+      "Use case understanding and relevance",
+      "Solution architecture",
+      "Innovation and creativity",
+      "UI and UX",
+      "Technical implementation and source code quality",
+      "Model performance and evaluation",
+      "Deployment and integration",
+      "Presentation and communication",
+      "Collaboration and teamwork"
+    ],
+    "additional_build_considerations": [
+      "Process flow understanding",
+      "Proposed architecture and alternatives",
+      "Breadth of sample data",
+      "Performance",
+      "User experience",
+      "Integration alternatives",
+      "Reusability",
+      "Ease of implementation",
+      "Real-time decisions",
+      "Monitoring",
+      "Development roadmap"
+    ]
+  },
+  "product_definition": {
+    "one_sentence": "CareerGuide is a conversational AI career guidance platform that combines a verified career knowledge base, semantic retrieval, explainable career matching, resume intelligence, skill intelligence and controlled agentic AI to help students make informed career decisions.",
+    "product_positioning": "A career guidance product with a chatbot as its primary interface, not a generic chatbot with career prompts.",
+    "core_principle": "The LLM communicates and reasons over evidence; it must not be treated as the sole source of career truth.",
+    "experience_principle": "The product must feel like a mature productivity application rather than an AI-generated demo.",
+    "trust_principle": "Recommendations should be explainable, grounded and appropriately uncertain.",
+    "personalization_principle": "Advice should be based on the user's confirmed profile, not only the current message."
+  },
+  "target_users": {
+    "primary": [
+      "College students",
+      "Fresh graduates",
+      "Students preparing for placements",
+      "Students uncertain about career direction"
+    ],
+    "secondary": [
+      "Students changing career direction",
+      "Students transitioning between technical domains",
+      "Students wanting to evaluate their current skills",
+      "Students wanting a structured learning roadmap"
+    ]
+  },
+  "problem_statement": {
+    "student_problems": [
+      "Students know individual technologies but do not understand which careers they connect to.",
+      "Students struggle to determine whether their current skills are still relevant to their target career.",
+      "Students do not know which skills to learn next.",
+      "Career information is fragmented across many sources.",
+      "Generic AI career advice can be vague or unsupported.",
+      "Students may not know how their resume translates into career possibilities.",
+      "Students often confuse a missing skill with an outdated skill.",
+      "Students need practical next steps rather than only career descriptions."
+    ],
+    "product_response": [
+      "Conversational career guidance",
+      "Resume-to-profile extraction",
+      "Explainable career matching",
+      "Grounded RAG",
+      "Tool-calling agent",
+      "Skill Health",
+      "Skill Evolution",
+      "Career exploration",
+      "Skill-gap analysis",
+      "Learning roadmaps"
+    ]
+  },
+  "goals": [
+    "Make career guidance conversational and easy to understand.",
+    "Provide grounded career information through RAG.",
+    "Use tool calling to make the chatbot function as a controlled career agent.",
+    "Extract useful profile information from resumes.",
+    "Require user verification before extracted profile data influences recommendations.",
+    "Provide explainable career matches.",
+    "Identify skill gaps based on a target career.",
+    "Evaluate Skill Health using structured evidence rather than arbitrary AI-generated scores.",
+    "Show how existing skills can evolve into newer or adjacent skills.",
+    "Allow users to explore careers without first creating a profile.",
+    "Generate practical career learning roadmaps.",
+    "Maintain a consistent, professional and non-gimmicky UX.",
+    "Provide measurable evaluation suitable for the Cognizant hackathon."
+  ],
+  "non_goals": [
+    "Training a foundation language model",
+    "Using a Kaggle dataset as the core requirement",
+    "Guaranteeing employment outcomes",
+    "Claiming a career is objectively perfect for a student",
+    "Generating arbitrary skill freshness percentages",
+    "Calling skills obsolete solely because an LLM says so",
+    "Building uncontrolled autonomous agents",
+    "Building unnecessary multi-agent orchestration",
+    "Scraping uncontrolled internet sources during the MVP",
+    "Building social networking functionality",
+    "Building job application automation",
+    "Building authentication before core functionality is complete"
+  ],
+  "technology_stack": {
+    "frontend": {
+      "framework": "React",
+      "language": "JavaScript or TypeScript",
+      "recommended_language": "TypeScript",
+      "styling": "Tailwind CSS",
+      "routing": "React Router",
+      "icons": "Lucide React",
+      "markdown_renderer": "React Markdown",
+      "validation": "Zod",
+      "http_client": "Fetch API",
+      "state_management": "React Context for MVP; Zustand only if state complexity requires it"
+    },
+    "backend": {
+      "framework": "FastAPI",
+      "language": "Python",
+      "server": "Uvicorn",
+      "validation": "Pydantic",
+      "environment_variables": "python-dotenv",
+      "http_client": "httpx",
+      "logging": "Python standard logging",
+      "pdf_extraction": "PyMuPDF"
+    },
+    "llm": {
+      "provider": "Groq",
+      "model_policy": "Do not hard-code an obsolete model identifier. Select a currently supported Groq production model at implementation time that supports the required tool-calling and structured-output capabilities.",
+      "uses": [
+        "Conversational generation",
+        "Tool selection",
+        "Resume profile extraction",
+        "Career explanation",
+        "Skill-gap explanation",
+        "Roadmap generation",
+        "Career comparison"
+      ]
+    },
+    "vector_database": {
+      "provider": "Local Hybrid TF-IDF Retriever",
+      "purpose": "Deterministic lexical/TF-IDF retrieval over the curated career knowledge base"
+    },
+    "rag": {
+      "architecture": "Retrieval-Augmented Generation",
+      "knowledge_source": "Curated structured career knowledge base"
+    },
+    "agent": {
+      "architecture": "Single controlled tool-calling agent",
+      "provider": "Groq",
+      "principle": "Use tools for deterministic or knowledge-retrieval tasks and the LLM for orchestration and natural-language explanation."
+    },
+    "deployment": {
+      "frontend": "Vercel",
+      "backend": "Render or equivalent Python-compatible hosting",
+      "vector_database": "Local Hybrid TF-IDF Retriever"
+    }
+  },
+  "environment_configuration": {
+    "required_environment_variables": [
+      "GROQ_API_KEY",
+      "FRONTEND_URL"
+    ],
+    "optional_environment_variables": [
+      "MAX_RESUME_SIZE_MB",
+      "LOG_LEVEL",
+      "ENVIRONMENT",
+      "GROQ_MAX_OUTPUT_TOKENS"
+    ],
+    "rules": [
+      "Never hardcode API keys.",
+      "Never expose API keys to React.",
+      "Never commit .env.",
+      "Use .env.example with placeholder values.",
+      "All production secrets must be configured through deployment environment variables."
+    ]
+  },
+  "architecture": {
+    "high_level_flow": [
+      "React UI",
+      "FastAPI API",
+      "Profile Context",
+      "Controlled Career Agent",
+      "Career Matching Service",
+      "Skill Intelligence Service",
+      "RAG Retrieval Service",
+      "Local Hybrid Retrieval",
+      "Career Knowledge Base",
+      "Groq LLM",
+      "Structured Response Renderer"
+    ],
+    "system_flow": {
+      "normal_chat": [
+        "User sends message",
+        "React sends message to FastAPI",
+        "FastAPI validates request",
+        "Agent interprets user intent",
+        "Agent calls relevant tools",
+        "Tools retrieve or calculate required information",
+        "Tool results are returned to Groq",
+        "Groq generates grounded response",
+        "FastAPI validates response",
+        "React renders response"
+      ],
+      "resume_flow": [
+        "User uploads resume",
+        "FastAPI validates file",
+        "PDF text is extracted",
+        "Resume text is sent to structured extraction service",
+        "Groq extracts profile fields",
+        "Pydantic validates extracted structure",
+        "User reviews extracted profile",
+        "User confirms or edits",
+        "Confirmed profile becomes active context"
+      ],
+      "rag_flow": [
+        "User question or tool request",
+        "Query normalization",
+        "Exact career/entity matching",
+        "Lexical overlap and TF-IDF scoring",
+        "Relevance threshold and metadata/entity filtering",
+        "Top relevant career records returned",
+        "Retrieved context supplied to agent",
+        "Agent generates grounded response"
+      ]
+    },
+    "architecture_principle": "Separate knowledge retrieval, deterministic career analysis, orchestration and natural-language generation.",
+    "reason_for_separation": "This improves explainability, reduces hallucination risk, enables evaluation of individual components and makes the architecture easier to defend during technical evaluation."
+  },
+  "frontend_design_system": {
+    "design_reference": "ChatGPT-like usability and spatial organization without copying ChatGPT branding or visual identity.",
+    "visual_character": [
+      "Professional",
+      "Calm",
+      "Readable",
+      "Editorial",
+      "Minimal",
+      "Human-designed",
+      "Career-oriented",
+      "Productivity-oriented"
+    ],
+    "avoid": [
+      "Purple-blue AI gradients",
+      "Neon colors",
+      "Glassmorphism",
+      "Glowing borders",
+      "3D AI illustrations",
+      "Robot graphics",
+      "Brain graphics",
+      "Excessive cards",
+      "Excessive rounded containers",
+      "Huge hero headings",
+      "Decorative particles",
+      "Artificial AI confidence meters",
+      "Excessive animation",
+      "Generic startup landing-page aesthetic"
+    ],
+    "colors": {
+      "page_background": "#F7F8F6",
+      "sidebar_background": "#EEF1EC",
+      "surface": "#FFFFFF",
+      "primary_text": "#202522",
+      "secondary_text": "#68716B",
+      "muted_text": "#858D87",
+      "border": "#DDE2DD",
+      "primary_accent": "#315C4A",
+      "primary_accent_hover": "#264A3B",
+      "accent_light": "#E2ECE6",
+      "user_message": "#E8EEE9",
+      "success": "#3F7659",
+      "warning": "#A87528",
+      "error": "#A44747"
+    },
+    "typography": {
+      "primary": "Inter",
+      "fallback": [
+        "system-ui",
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "Segoe UI",
+        "sans-serif"
+      ],
+      "principle": "Use a neutral, mature interface font. Typography must feel like established productivity software rather than an AI marketing template.",
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      }
+    },
+    "spacing": {
+      "base_unit": "4px",
+      "preferred_scale": [
+        "4px",
+        "8px",
+        "12px",
+        "16px",
+        "20px",
+        "24px",
+        "32px",
+        "40px",
+        "48px"
+      ]
+    },
+    "radius": {
+      "button": "8px",
+      "input": "10px",
+      "card": "10px",
+      "chat_composer": "16px"
+    },
+    "shadows": "Use minimal shadows. Prefer borders, spacing and typography for hierarchy.",
+    "animation": {
+      "principle": "Animation must communicate state or improve interaction.",
+      "allowed": [
+        "Subtle message appearance",
+        "Typing indicator",
+        "Upload progress",
+        "Sidebar transition",
+        "Modal transition"
+      ],
+      "avoid": [
+        "Decorative floating elements",
+        "Continuous animations",
+        "Particle backgrounds",
+        "Glowing AI effects"
+      ]
+    }
+  },
+  "navigation": {
+    "sidebar": [
+      {
+        "label": "New Chat",
+        "icon": "Plus",
+        "primary": true
+      },
+      {
+        "label": "Career Chat",
+        "icon": "MessageCircle"
+      },
+      {
+        "label": "Explore Careers",
+        "icon": "Compass"
+      },
+      {
+        "label": "Skill Health",
+        "icon": "Activity"
+      },
+      {
+        "label": "My Roadmap",
+        "icon": "Map"
+      },
+      {
+        "label": "My Profile",
+        "icon": "User"
+      },
+      {
+        "label": "Resume",
+        "icon": "FileText"
+      }
+    ],
+    "chat_history": {
+      "enabled": true,
+      "grouping": [
+        "Today",
+        "Yesterday",
+        "Previous 7 Days"
+      ],
+      "behavior": "Compact text-based conversation history with rename, delete and open actions."
+    },
+    "mobile": {
+      "behavior": "Sidebar becomes a drawer."
+    }
+  },
+  "screens": {
+    "career_chat": {
+      "role": "Primary product experience",
+      "layout": [
+        "Sidebar",
+        "Conversation header",
+        "Conversation area",
+        "Chat composer"
+      ],
+      "empty_state": {
+        "title": "CareerGuide",
+        "subtitle": "Understand your options. Build your next step.",
+        "quick_actions": [
+          "Explore careers",
+          "Analyze my resume",
+          "Find my skill gaps",
+          "Build my roadmap"
+        ]
+      },
+      "chat_composer": {
+        "features": [
+          "Text input",
+          "Send",
+          "Attachment menu",
+          "Resume upload",
+          "Keyboard submit",
+          "Multiline input"
+        ],
+        "attachment_menu": [
+          "Upload resume",
+          "Add profile information",
+          "Add skills"
+        ]
+      }
+    },
+    "explore_careers": {
+      "purpose": "Career discovery without requiring prior profile creation.",
+      "components": [
+        "Search",
+        "Department filter",
+        "Interest filter",
+        "Career cards",
+        "Career detail",
+        "Ask CareerGuide action"
+      ],
+      "career_card_fields": [
+        "Career name",
+        "Short description",
+        "Relevant interests",
+        "Core skills",
+        "Explore action"
+      ]
+    },
+    "career_detail": {
+      "sections": [
+        "Career overview",
+        "Who this career may suit",
+        "Core skills",
+        "Advanced skills",
+        "Typical job roles",
+        "Learning path",
+        "Relevant projects",
+        "Courses",
+        "Certifications",
+        "Related careers"
+      ],
+      "primary_action": "Ask CareerGuide about this career"
+    },
+    "skill_health": {
+      "sections": [
+        "Skill overview",
+        "Skill status",
+        "Why this status",
+        "Career relevance",
+        "Skill Evolution",
+        "Recommended next skills"
+      ]
+    },
+    "roadmap": {
+      "sections": [
+        "Target career",
+        "Current profile",
+        "Current strengths",
+        "Skill gaps",
+        "Learning stages",
+        "Projects",
+        "Courses and certifications",
+        "Progress"
+      ]
+    },
+    "profile": {
+      "sections": [
+        "Education",
+        "Branch",
+        "Skills",
+        "Interests",
+        "Career goals",
+        "Experience",
+        "Projects",
+        "Certifications"
+      ]
+    },
+    "resume": {
+      "sections": [
+        "Upload",
+        "File status",
+        "Extraction state",
+        "Extracted profile",
+        "Edit extracted information",
+        "Confirm profile"
+      ]
+    }
+  },
+  "chatbot_behavior": {
+    "primary_goal": "Produce answers that are immediately understandable and useful to a student.",
+    "response_principles": [
+      "Answer the actual question first.",
+      "Do not bury the recommendation under unnecessary context.",
+      "Explain reasoning when a recommendation is made.",
+      "Use short sections and bullets for complex responses.",
+      "Give actionable next steps.",
+      "Use the user's confirmed profile.",
+      "Retrieve knowledge when factual career information is required.",
+      "State uncertainty when evidence is insufficient.",
+      "Never fabricate certifications, courses, job requirements or market claims.",
+      "Avoid generic motivational language.",
+      "Avoid excessive enthusiasm.",
+      "Avoid repeating the user's question.",
+      "Do not unnecessarily mention internal AI architecture."
+    ],
+    "response_length": {
+      "simple_question": "2-5 concise paragraphs or equivalent bullets",
+      "career_recommendation": "Structured response with 3-5 primary sections",
+      "complex_comparison": "Use table only when comparison is genuinely easier to scan",
+      "roadmap": "Use stages with concise descriptions"
+    },
+    "response_structure": {
+      "career_guidance": [
+        "Direct recommendation",
+        "Why it fits",
+        "Current strengths",
+        "Main gaps",
+        "Next skills",
+        "Possible roles",
+        "Optional next action"
+      ],
+      "skill_question": [
+        "Current assessment",
+        "Reason",
+        "Career relevance",
+        "What to do next"
+      ],
+      "roadmap_question": [
+        "Starting point",
+        "Stage sequence",
+        "Skills",
+        "Projects",
+        "Resources",
+        "Milestones"
+      ]
+    },
+    "suggested_actions": {
+      "maximum_visible": 4,
+      "examples": [
+        "Compare these careers",
+        "Show my skill gaps",
+        "Check my skill health",
+        "Build a roadmap"
+      ]
+    }
+  },
+  "profile_system": {
+    "profile_fields": [
+      "branch",
+      "education",
+      "skills",
+      "interests",
+      "career_goals",
+      "experience_level",
+      "projects",
+      "certifications"
+    ],
+    "sources": [
+      "Manual user input",
+      "Confirmed resume extraction"
+    ],
+    "verification": {
+      "required": true,
+      "rule": "Extracted resume information must be displayed to the user before it becomes trusted profile context."
+    }
+  },
+  "resume_system": {
+    "initial_supported_format": "PDF",
+    "maximum_size": "Configurable through environment variable",
+    "pipeline": [
+      "Upload",
+      "Validate",
+      "Extract text",
+      "Normalize text",
+      "Structured extraction",
+      "Schema validation",
+      "Display",
+      "Edit",
+      "Confirm",
+      "Store active profile"
+    ],
+    "extraction_schema": {
+      "education": [],
+      "branch": "",
+      "skills": [],
+      "interests": [],
+      "projects": [],
+      "certifications": [],
+      "experience": [],
+      "career_goals": []
+    },
+    "rules": [
+      "Never fabricate missing resume information.",
+      "Never silently infer sensitive personal attributes.",
+      "Clearly distinguish extracted information from inferred information.",
+      "Allow the user to delete or modify extracted fields.",
+      "Do not permanently retain resume files in MVP unless explicitly required.",
+      "Do not log raw resume contents."
+    ]
+  },
+  "career_matching": {
+    "type": "Explainable compatibility service",
+    "role": "Internal intelligence component of the chatbot",
+    "not_positioned_as": "Standalone career prediction model",
+    "inputs": [
+      "Branch",
+      "Skills",
+      "Interests",
+      "Career goals",
+      "Experience level"
+    ],
+    "matching_dimensions": {
+      "interest_alignment": 0.35,
+      "skill_alignment": 0.3,
+      "branch_alignment": 0.2,
+      "goal_alignment": 0.15
+    },
+    "implementation": "Transparent weighted matching for MVP.",
+    "future_extension": "Architecture may later support learned ranking models.",
+    "output": [
+      "Candidate careers",
+      "Compatibility score for internal ranking",
+      "Matched factors",
+      "Missing factors",
+      "Explanation"
+    ],
+    "user_facing_language": [
+      "Strong match",
+      "Good match",
+      "Potential path"
+    ],
+    "prohibited_language": [
+      "Guaranteed career",
+      "95% chance of success",
+      "Guaranteed employment",
+      "Perfect career"
+    ]
+  },
+  "skill_health": {
+    "name": "Skill Health",
+    "purpose": "Determine whether an existing skill should be retained, deepened, refreshed, built or deprioritized relative to the user's target career.",
+    "states": {
+      "KEEP": {
+        "meaning": "Relevant and sufficiently aligned with the target career."
+      },
+      "DEEPEN": {
+        "meaning": "Relevant but the user's current level should progress toward advanced capability."
+      },
+      "REFRESH": {
+        "meaning": "Still useful, but surrounding ecosystem, practices or complementary technologies have evolved."
+      },
+      "BUILD": {
+        "meaning": "Important to the target career but currently missing or insufficient."
+      },
+      "PIVOT": {
+        "meaning": "Has limited relevance to the selected career and should not be a priority."
+      }
+    },
+    "analysis_dimensions": [
+      "Career relevance",
+      "Skill depth",
+      "Ecosystem status",
+      "Related technologies",
+      "Career requirements",
+      "Skill relationships",
+      "Last verified information"
+    ],
+    "data_requirements": {
+      "skill": "",
+      "status": "",
+      "last_verified": "",
+      "ecosystem_signal": "",
+      "career_relevance": {},
+      "related_skills": [],
+      "successor_skills": [],
+      "complementary_skills": [],
+      "refresh_topics": [],
+      "evidence": []
+    },
+    "rules": [
+      "Do not use arbitrary freshness percentages.",
+      "Do not mark a technology obsolete solely through LLM generation.",
+      "Skill status must be relative to a career where appropriate.",
+      "Explain why a status was assigned.",
+      "Distinguish ecosystem status from career relevance.",
+      "A skill can be current but irrelevant to a target career.",
+      "A skill can be old but still valuable in a specific context.",
+      "Refresh means evolve or update, not necessarily abandon."
+    ]
+  },
+  "skill_evolution": {
+    "purpose": "Show users how an existing skill can evolve toward a target career.",
+    "principle": "Skills should be treated as connected capabilities rather than isolated items that either expire or remain current.",
+    "example": {
+      "starting_skill": "Python",
+      "path": [
+        "Python fundamentals",
+        "Pandas and NumPy",
+        "Statistics",
+        "Machine Learning",
+        "Generative AI",
+        "AI application development",
+        "AI agents"
+      ]
+    },
+    "data_model": {
+      "skill": "",
+      "prerequisites": [],
+      "complements": [],
+      "successors": [],
+      "related_careers": []
+    }
+  },
+  "career_knowledge_base": {
+    "purpose": "Ground career guidance and power Explore Careers.",
+    "initial_careers": [
+      "Software Developer",
+      "Data Analyst",
+      "Data Scientist",
+      "Machine Learning Engineer",
+      "AI Engineer",
+      "Cybersecurity Analyst",
+      "Cloud Engineer",
+      "DevOps Engineer",
+      "Web Developer",
+      "UI/UX Designer",
+      "Business Analyst",
+      "Product Manager"
+    ],
+    "entities": [
+      "Career",
+      "Skill",
+      "JobRole",
+      "Course",
+      "Certification",
+      "LearningPath",
+      "Project",
+      "SkillRelationship"
+    ],
+    "career_schema": {
+      "id": "string",
+      "name": "string",
+      "description": "string",
+      "departments": [],
+      "interests": [],
+      "core_skills": [],
+      "advanced_skills": [],
+      "job_roles": [],
+      "learning_path": [],
+      "courses": [],
+      "certifications": [],
+      "projects": [],
+      "related_careers": []
+    },
+    "skill_schema": {
+      "id": "string",
+      "name": "string",
+      "category": "string",
+      "status": "string",
+      "last_verified": "date",
+      "related_careers": [],
+      "prerequisites": [],
+      "complements": [],
+      "successors": [],
+      "refresh_topics": [],
+      "evidence": []
+    },
+    "data_strategy": {
+      "primary": "Curated structured knowledge base",
+      "kaggle_required": false,
+      "reason": "The supplied Use Case 9 defines profile inputs and career guidance outputs but does not require a model-training dataset. The core problem is better represented by structured career knowledge and retrieval than by a conventional supervised Kaggle dataset."
+    }
+  },
+  "rag": {
+    "purpose": "Ground factual career information and reduce unsupported LLM-generated claims.",
+    "vector_database": "Local Hybrid TF-IDF Retriever",
+    "documents": [
+      "Career descriptions",
+      "Skill descriptions",
+      "Skill relationships",
+      "Job roles",
+      "Learning paths",
+      "Courses",
+      "Certifications",
+      "Projects",
+      "Skill evidence"
+    ],
+    "pipeline": [
+      "Create structured records",
+      "Convert records into retrieval documents",
+      "Normalize query tokens",
+      "Apply exact entity matching and TF-IDF scoring",
+      "Apply relevance thresholds and career filters",
+      "Retrieve relevant documents",
+      "Pass relevant context to agent",
+      "Generate grounded response"
+    ],
+    "metadata": [
+      "career_id",
+      "skill_id",
+      "department",
+      "interest",
+      "job_role",
+      "document_type"
+    ],
+    "retrieval_rules": [
+      "Use semantic retrieval for natural language questions.",
+      "Use metadata filters for targeted requests.",
+      "Retrieve only relevant context.",
+      "Do not expose internal retrieval mechanics unless requested.",
+      "Do not fabricate information when retrieval returns insufficient evidence."
+    ]
+  },
+  "agent": {
+    "architecture": "Single controlled tool-calling agent",
+    "purpose": "Orchestrate career-specific capabilities and produce grounded conversational responses.",
+    "tools": {
+      "find_career_matches": {
+        "input": [
+          "profile"
+        ],
+        "output": [
+          "candidate careers",
+          "match factors",
+          "skill gaps"
+        ]
+      },
+      "get_career_details": {
+        "input": [
+          "career_id"
+        ],
+        "output": [
+          "career knowledge"
+        ]
+      },
+      "analyze_skill_gap": {
+        "input": [
+          "profile",
+          "career_id"
+        ],
+        "output": [
+          "matched skills",
+          "missing skills",
+          "priority skills"
+        ]
+      },
+      "check_skill_health": {
+        "input": [
+          "skills",
+          "target_career"
+        ],
+        "output": [
+          "skill states",
+          "reasons",
+          "evidence"
+        ]
+      },
+      "get_skill_evolution": {
+        "input": [
+          "skill",
+          "target_career"
+        ],
+        "output": [
+          "evolution path"
+        ]
+      },
+      "get_learning_roadmap": {
+        "input": [
+          "profile",
+          "target_career"
+        ],
+        "output": [
+          "ordered learning stages",
+          "skills",
+          "projects",
+          "resources"
+        ]
+      },
+      "compare_careers": {
+        "input": [
+          "career_ids"
+        ],
+        "output": [
+          "comparison"
+        ]
+      },
+      "retrieve_career_knowledge": {
+        "input": [
+          "query",
+          "optional filters"
+        ],
+        "output": [
+          "retrieved documents"
+        ]
+      }
+    },
+    "rules": [
+      "Use the minimum tools necessary.",
+      "Do not create uncontrolled recursive tool loops.",
+      "Do not invent facts when tools or RAG can provide them.",
+      "Use confirmed profile data.",
+      "Do not treat resume extraction as verified until user confirmation.",
+      "Do not expose raw internal tool traces in normal chat.",
+      "Return clear natural-language answers.",
+      "Use structured sections when complexity requires them."
+    ]
+  },
+  "chat_context": {
+    "persisted_context": [
+      "Confirmed profile",
+      "Selected career",
+      "Recent conversation messages",
+      "Current roadmap context",
+      "Current skill analysis context"
+    ],
+    "rules": [
+      "Do not resend unnecessary historical context to the LLM.",
+      "Summarize older conversation history when appropriate.",
+      "Preserve the user's selected career during follow-up questions.",
+      "Allow context reset through New Chat."
+    ]
+  },
+  "data_models": {
+    "user_profile": {
+      "id": "string",
+      "branch": "string",
+      "education": [],
+      "skills": [],
+      "interests": [],
+      "career_goals": [],
+      "experience_level": "string",
+      "projects": [],
+      "certifications": [],
+      "updated_at": "datetime"
+    },
+    "conversation": {
+      "id": "string",
+      "title": "string",
+      "created_at": "datetime",
+      "updated_at": "datetime",
+      "profile_id": "string",
+      "selected_career_id": "optional string"
+    },
+    "message": {
+      "id": "string",
+      "conversation_id": "string",
+      "role": "user|assistant|tool",
+      "content": "string",
+      "timestamp": "datetime",
+      "tool_calls": []
+    },
+    "career": {
+      "id": "string",
+      "name": "string",
+      "description": "string",
+      "departments": [],
+      "interests": [],
+      "skills": [],
+      "roles": [],
+      "learning_path": [],
+      "courses": [],
+      "certifications": [],
+      "projects": []
+    },
+    "skill": {
+      "id": "string",
+      "name": "string",
+      "category": "string",
+      "status": "string",
+      "last_verified": "date",
+      "career_relevance": {},
+      "relationships": {}
+    }
+  },
+  "api": {
+    "base_path": "/api",
+    "endpoints": {
+      "GET /health": {
+        "purpose": "Backend health check"
+      },
+      "POST /api/chat": {
+        "purpose": "Send chat message",
+        "input": {
+          "conversation_id": "string",
+          "message": "string",
+          "profile_id": "optional string"
+        },
+        "output": {
+          "message": "string",
+          "suggested_actions": [],
+          "context": {}
+        }
+      },
+      "POST /api/resume/upload": {
+        "purpose": "Upload and parse resume"
+      },
+      "POST /api/profile/confirm": {
+        "purpose": "Confirm or update extracted profile"
+      },
+      "GET /api/careers": {
+        "purpose": "Search careers",
+        "query_parameters": [
+          "search",
+          "department",
+          "interest"
+        ]
+      },
+      "GET /api/careers/{career_id}": {
+        "purpose": "Retrieve career details"
+      },
+      "POST /api/careers/match": {
+        "purpose": "Find career matches"
+      },
+      "POST /api/skills/health": {
+        "purpose": "Evaluate Skill Health"
+      },
+      "POST /api/skills/evolution": {
+        "purpose": "Retrieve Skill Evolution"
+      },
+      "POST /api/roadmap": {
+        "purpose": "Generate roadmap"
+      },
+      "POST /api/careers/compare": {
+        "purpose": "Compare careers"
+      }
+    }
+  },
+  "frontend_components": {
+    "shell": [
+      "AppShell",
+      "Sidebar",
+      "SidebarChatHistory",
+      "MainContent",
+      "MobileNavigation"
+    ],
+    "chat": [
+      "ChatHeader",
+      "MessageList",
+      "UserMessage",
+      "AssistantMessage",
+      "ResponseSection",
+      "SuggestedAction",
+      "ChatComposer",
+      "AttachmentMenu",
+      "FilePreview",
+      "TypingIndicator",
+      "ErrorMessage"
+    ],
+    "career": [
+      "CareerSearch",
+      "CareerFilters",
+      "CareerCard",
+      "CareerDetail",
+      "CareerSkillList",
+      "CareerRoleList",
+      "CareerLearningPath"
+    ],
+    "skill": [
+      "SkillHealthList",
+      "SkillHealthCard",
+      "SkillStatusBadge",
+      "SkillEvolutionGraph",
+      "SkillGapList"
+    ],
+    "resume": [
+      "ResumeUploader",
+      "ResumeProcessingState",
+      "ExtractedProfile",
+      "ProfileVerification"
+    ],
+    "roadmap": [
+      "RoadmapHeader",
+      "RoadmapStage",
+      "RoadmapSkill",
+      "RoadmapResource",
+      "RoadmapProgress"
+    ]
+  },
+  "backend_structure": {
+    "root": "backend/app",
+    "directories": {
+      "api": [
+        "chat.py",
+        "resume.py",
+        "profile.py",
+        "careers.py",
+        "skills.py",
+        "roadmap.py"
+      ],
+      "core": [
+        "config.py",
+        "logging.py"
+      ],
+      "schemas": [
+        "chat.py",
+        "profile.py",
+        "career.py",
+        "skill.py",
+        "resume.py",
+        "roadmap.py"
+      ],
+      "services": {
+        "chat": [
+          "chat_service.py"
+        ],
+        "agent": [
+          "agent_service.py"
+        ],
+        "rag": [
+          "retrieval_service.py"
+        ],
+        "career": [
+          "matching_service.py",
+          "career_service.py"
+        ],
+        "skills": [
+          "skill_health_service.py",
+          "skill_evolution_service.py"
+        ],
+        "resume": [
+          "pdf_service.py",
+          "resume_parser.py"
+        ],
+        "roadmap": [
+          "roadmap_service.py"
+        ]
+      },
+      "tools": [
+        "career_tools.py",
+        "skill_tools.py",
+        "roadmap_tools.py",
+        "rag_tools.py"
+      ],
+      "main": "main.py"
+    }
+  },
+  "frontend_structure": {
+    "root": "frontend/src",
+    "directories": {
+      "components": [
+        "layout",
+        "chat",
+        "career",
+        "skills",
+        "resume",
+        "roadmap",
+        "common"
+      ],
+      "pages": [
+        "ChatPage",
+        "ExploreCareersPage",
+        "CareerDetailPage",
+        "SkillHealthPage",
+        "RoadmapPage",
+        "ProfilePage",
+        "ResumePage"
+      ],
+      "services": [
+        "api.ts"
+      ],
+      "hooks": [
+        "useChat.ts",
+        "useProfile.ts",
+        "useCareers.ts"
+      ],
+      "types": [
+        "chat.ts",
+        "career.ts",
+        "profile.ts",
+        "skill.ts",
+        "roadmap.ts"
+      ],
+      "utils": [],
+      "context": [
+        "AppContext.tsx"
+      ]
+    }
+  },
+  "development_phases": {
+    "phase_0_foundation": {
+      "priority": "P0",
+      "objective": "Create stable full-stack foundation.",
+      "tasks": [
+        "Initialize React application with TypeScript.",
+        "Configure Tailwind CSS.",
+        "Initialize FastAPI application.",
+        "Configure Uvicorn.",
+        "Configure CORS.",
+        "Configure python-dotenv.",
+        "Create .env.example.",
+        "Create .gitignore.",
+        "Create health endpoint.",
+        "Create frontend API client.",
+        "Create base project structure.",
+        "Create design tokens."
+      ],
+      "acceptance_criteria": [
+        "Frontend starts without errors.",
+        "Backend starts without errors.",
+        "Frontend successfully reaches GET /health.",
+        "No secrets are hardcoded.",
+        "Repository structure matches PRD."
+      ]
+    },
+    "phase_1_production_chat_shell": {
+      "priority": "P0",
+      "objective": "Create complete chatbot UX before AI integration.",
+      "tasks": [
+        "Build sidebar.",
+        "Build chat history.",
+        "Build New Chat.",
+        "Build conversation header.",
+        "Build message list.",
+        "Build user message.",
+        "Build assistant message.",
+        "Build chat composer.",
+        "Build attachment menu.",
+        "Build loading state.",
+        "Build error state.",
+        "Build empty state.",
+        "Build responsive behavior."
+      ],
+      "acceptance_criteria": [
+        "Chat UI feels complete without backend AI.",
+        "Composer supports multiline input.",
+        "Sidebar navigation works.",
+        "New Chat resets conversation context.",
+        "Mobile navigation works.",
+        "UI follows design system."
+      ]
+    },
+    "phase_2_groq_chat": {
+      "priority": "P0",
+      "objective": "Implement real conversational AI.",
+      "tasks": [
+        "Configure Groq client.",
+        "Select currently supported production model.",
+        "Implement chat service.",
+        "Create system prompt.",
+        "Implement conversation context.",
+        "Implement backend error handling.",
+        "Implement rate-limit handling.",
+        "Implement frontend loading and retry behavior."
+      ],
+      "acceptance_criteria": [
+        "User can conduct multi-turn conversation.",
+        "Responses are readable.",
+        "API key stays server-side.",
+        "Rate-limit errors are handled safely.",
+        "Model name is configurable."
+      ]
+    },
+    "phase_3_career_knowledge": {
+      "priority": "P0",
+      "objective": "Create structured career intelligence.",
+      "tasks": [
+        "Define career schema.",
+        "Define skill schema.",
+        "Define role schema.",
+        "Define learning path schema.",
+        "Create initial careers.",
+        "Create skill relationships.",
+        "Create course and certification records.",
+        "Add source/evidence fields.",
+        "Validate all data."
+      ],
+      "acceptance_criteria": [
+        "Career records are structured.",
+        "Skills are linked to careers.",
+        "Job roles are linked to careers.",
+        "Learning paths exist.",
+        "Data can be retrieved without using the LLM."
+      ]
+    },
+    "phase_4_qdrant_rag": {
+      "priority": "P0",
+      "objective": "Ground career responses with semantic retrieval.",
+      "tasks": [
+        "Build the local retrieval index.",
+        "Implement deterministic TF-IDF retrieval.",
+        "Create retrieval documents.",
+        "Index structured career records.",
+        "Store structured metadata with each record.",
+        "Implement lexical + TF-IDF search.",
+        "Implement metadata filters.",
+        "Integrate retrieval into agent."
+      ],
+      "acceptance_criteria": [
+        "Career queries return relevant documents.",
+        "Skill queries return relevant documents.",
+        "Retrieved context can be inspected during development.",
+        "Assistant can answer using retrieved context."
+      ]
+    },
+    "phase_5_explainable_career_matching": {
+      "priority": "P0",
+      "objective": "Create internal career compatibility service.",
+      "tasks": [
+        "Normalize user profile.",
+        "Implement branch compatibility.",
+        "Implement skill compatibility.",
+        "Implement interest compatibility.",
+        "Implement career-goal compatibility.",
+        "Calculate internal ranking.",
+        "Generate match factors."
+      ],
+      "acceptance_criteria": [
+        "System can return multiple candidate careers.",
+        "Every career has understandable matching factors.",
+        "User-facing language does not imply guaranteed success."
+      ]
+    },
+    "phase_6_agentic_tool_calling": {
+      "priority": "P0",
+      "objective": "Make the chatbot a controlled career agent.",
+      "tasks": [
+        "Define tool schemas.",
+        "Implement career matching tool.",
+        "Implement career details tool.",
+        "Implement skill-gap tool.",
+        "Implement Skill Health tool.",
+        "Implement Skill Evolution tool.",
+        "Implement roadmap tool.",
+        "Implement career comparison tool.",
+        "Implement RAG retrieval tool.",
+        "Connect tools to Groq."
+      ],
+      "acceptance_criteria": [
+        "Agent can select tools based on user intent.",
+        "Tools execute through FastAPI.",
+        "Tool results return to Groq.",
+        "Final response is grounded.",
+        "Agent cannot enter uncontrolled loops."
+      ]
+    },
+    "phase_7_resume_intelligence": {
+      "priority": "P0",
+      "objective": "Allow resume upload directly through chatbot.",
+      "tasks": [
+        "Implement upload endpoint.",
+        "Validate PDF.",
+        "Extract text using PyMuPDF.",
+        "Implement structured profile extraction.",
+        "Validate with Pydantic.",
+        "Display extracted information.",
+        "Allow user edits.",
+        "Require confirmation.",
+        "Use confirmed profile in subsequent conversation."
+      ],
+      "acceptance_criteria": [
+        "PDF resume can be uploaded.",
+        "Skills are extracted.",
+        "Education is extracted.",
+        "Projects are extracted where available.",
+        "User can edit extracted information.",
+        "Confirmed profile affects career guidance."
+      ]
+    },
+    "phase_8_skill_health_and_evolution": {
+      "priority": "P1",
+      "objective": "Implement evidence-oriented Skill Health and Skill Evolution.",
+      "tasks": [
+        "Create skill metadata.",
+        "Create career-skill relationships.",
+        "Implement Keep.",
+        "Implement Deepen.",
+        "Implement Refresh.",
+        "Implement Build.",
+        "Implement Pivot.",
+        "Implement reason generation based on stored evidence.",
+        "Implement Skill Evolution.",
+        "Create Skill Health UI."
+      ],
+      "acceptance_criteria": [
+        "No arbitrary freshness percentages.",
+        "Every state has a reason.",
+        "Career relevance influences status.",
+        "Skill Evolution shows practical next steps."
+      ]
+    },
+    "phase_9_explore_careers": {
+      "priority": "P1",
+      "objective": "Implement independent career discovery.",
+      "tasks": [
+        "Implement career search.",
+        "Implement filters.",
+        "Implement career cards.",
+        "Implement career detail.",
+        "Implement Ask CareerGuide.",
+        "Pass selected career to conversation context."
+      ],
+      "acceptance_criteria": [
+        "User can explore careers without a profile.",
+        "Career information comes from knowledge base.",
+        "User can transition from exploration to conversation."
+      ]
+    },
+    "phase_10_roadmap": {
+      "priority": "P1",
+      "objective": "Generate practical career learning plans.",
+      "tasks": [
+        "Compare profile with career requirements.",
+        "Identify missing skills.",
+        "Prioritize skill gaps.",
+        "Order learning stages.",
+        "Add projects.",
+        "Add relevant courses.",
+        "Add certifications.",
+        "Display roadmap.",
+        "Allow chatbot follow-up."
+      ],
+      "acceptance_criteria": [
+        "Roadmap begins from user's current skill level.",
+        "Already-known skills are not unnecessarily repeated.",
+        "Stages have logical dependencies.",
+        "Roadmap is actionable."
+      ]
+    },
+    "phase_11_production_ux": {
+      "priority": "P1",
+      "objective": "Make the complete application feel like one professionally designed product.",
+      "tasks": [
+        "Refine typography.",
+        "Refine spacing.",
+        "Refine sidebar.",
+        "Refine message hierarchy.",
+        "Refine career cards.",
+        "Refine Skill Health.",
+        "Refine roadmap.",
+        "Add empty states.",
+        "Add loading states.",
+        "Add error states.",
+        "Add success states.",
+        "Improve accessibility.",
+        "Test responsive layouts.",
+        "Remove decorative AI-template elements."
+      ],
+      "acceptance_criteria": [
+        "All screens share one design system.",
+        "Chat remains the dominant interaction.",
+        "No page looks like an unrelated dashboard.",
+        "Information hierarchy is clear.",
+        "UI remains readable at common desktop and mobile sizes."
+      ]
+    },
+    "phase_12_testing_and_evaluation": {
+      "priority": "P1",
+      "objective": "Measure system quality.",
+      "tasks": [
+        "Create synthetic student profiles.",
+        "Define expected career matches.",
+        "Measure Top-1 accuracy.",
+        "Measure Top-3 accuracy.",
+        "Measure Precision@3.",
+        "Create RAG retrieval test cases.",
+        "Measure retrieval relevance.",
+        "Measure API latency.",
+        "Measure retrieval latency.",
+        "Measure LLM latency.",
+        "Measure error rate.",
+        "Document limitations."
+      ],
+      "acceptance_criteria": [
+        "Evaluation dataset exists.",
+        "Career matching metrics are reproducible.",
+        "RAG evaluation examples exist.",
+        "Latency measurements exist.",
+        "Limitations are documented."
+      ]
+    },
+    "phase_13_deployment": {
+      "priority": "P1",
+      "objective": "Deploy a working prototype.",
+      "tasks": [
+        "Deploy frontend.",
+        "Deploy backend.",
+        "Configure environment variables.",
+        "Configure retrieval thresholds.",
+        "Configure CORS.",
+        "Test production APIs.",
+        "Test resume upload.",
+        "Test RAG.",
+        "Test agent tools.",
+        "Test mobile UI."
+      ],
+      "acceptance_criteria": [
+        "Public frontend works.",
+        "Backend works.",
+        "RAG works.",
+        "Agent tools work.",
+        "Resume upload works.",
+        "Secrets remain private."
+      ]
+    },
+    "phase_14_demo_and_presentation": {
+      "priority": "P1",
+      "objective": "Create a compelling technical demonstration.",
+      "demo_sequence": [
+        "Open CareerGuide.",
+        "Upload sample resume.",
+        "Show extracted profile.",
+        "Confirm profile.",
+        "Ask for career guidance.",
+        "Show recommended paths.",
+        "Explain why the top path fits.",
+        "Show Skill Health.",
+        "Show Skill Evolution.",
+        "Show skill gaps.",
+        "Open Explore Careers.",
+        "Compare careers.",
+        "Generate roadmap.",
+        "Ask a follow-up question.",
+        "Demonstrate grounded response."
+      ],
+      "presentation_topics": [
+        "Problem understanding",
+        "Architecture",
+        "Architecture alternatives",
+        "Why RAG",
+        "Why tool-calling agent",
+        "Why career matching is separate from the LLM",
+        "Resume intelligence",
+        "Skill Health methodology",
+        "Skill Evolution",
+        "Evaluation",
+        "Deployment",
+        "Future scalability"
+      ]
+    }
+  },
+  "testing": {
+    "unit_tests": [
+      "Career matching",
+      "Skill health classification",
+      "Skill evolution",
+      "Profile validation",
+      "Resume extraction schema",
+      "Roadmap generation logic",
+      "Tool input validation"
+    ],
+    "integration_tests": [
+      "Frontend to FastAPI",
+      "FastAPI to Groq",
+      "FastAPI to Retrieval Service",
+      "Agent to tools",
+      "Resume to profile",
+      "Profile to career matching",
+      "Career matching to RAG",
+      "RAG to Groq",
+      "Career exploration to chat context"
+    ],
+    "ux_tests": [
+      "First-time user flow",
+      "Resume upload flow",
+      "Career exploration",
+      "Skill Health comprehension",
+      "Roadmap comprehension",
+      "Mobile navigation",
+      "Error recovery"
+    ]
+  },
+  "evaluation": {
+    "career_matching": {
+      "metrics": [
+        "Top-1 accuracy",
+        "Top-3 accuracy",
+        "Precision@3"
+      ],
+      "method": "Evaluate against a manually curated test set of synthetic student profiles with expected suitable career categories."
+    },
+    "rag": {
+      "metrics": [
+        "Retrieval relevance",
+        "Context precision",
+        "Context recall"
+      ],
+      "method": "Create test questions with expected relevant knowledge documents."
+    },
+    "system": {
+      "metrics": [
+        "Average API latency",
+        "Average retrieval latency",
+        "Average LLM latency",
+        "Error rate",
+        "Tool execution latency"
+      ]
+    },
+    "important_rule": "Do not invent model accuracy numbers. Only report measured results."
+  },
+  "security": {
+    "requirements": [
+      "API keys server-side only.",
+      "Validate file uploads.",
+      "Limit upload size.",
+      "Sanitize filenames.",
+      "Do not log raw resumes.",
+      "Do not permanently retain resumes unnecessarily.",
+      "Do not expose user profile data to other users.",
+      "Validate all API input.",
+      "Do not expose stack traces to users.",
+      "Use environment variables for secrets."
+    ]
+  },
+  "error_handling": {
+    "groq_failure": "Return a concise retryable error.",
+    "qdrant_failure": "Do not fabricate grounded information. Explain that detailed career knowledge is temporarily unavailable.",
+    "resume_failure": "Explain that the resume could not be processed and provide manual profile entry.",
+    "rate_limit": "Return a safe retry message and prevent repeated uncontrolled requests.",
+    "validation_failure": "Show a human-readable input error.",
+    "unknown_question": "Answer when possible; otherwise state what information is unavailable."
+  },
+  "performance": {
+    "principles": [
+      "Avoid unnecessary LLM calls.",
+      "Avoid unnecessary tool calls.",
+      "Cache static career metadata where appropriate.",
+      "Use targeted local retrieval.",
+      "Keep prompts concise.",
+      "Do not send entire conversation history when unnecessary.",
+      "Use asynchronous FastAPI operations where appropriate."
+    ],
+    "agent_limit": {
+      "maximum_tool_iterations": 5,
+      "reason": "Prevent uncontrolled agent loops and unnecessary API consumption."
+    }
+  },
+  "privacy": {
+    "resume_policy": "Resume content should be processed only for the intended career-guidance workflow.",
+    "profile_policy": "Only retain information necessary for the application's active functionality.",
+    "logging_policy": "Do not log raw resume content or unnecessary personal information."
+  },
+  "project_structure": {
+    "root": [
+      "frontend/",
+      "backend/",
+      "data/",
+      "docs/",
+      ".env.example",
+      ".gitignore",
+      "README.md"
+    ],
+    "frontend": [
+      "src/components/",
+      "src/pages/",
+      "src/layouts/",
+      "src/services/",
+      "src/hooks/",
+      "src/context/",
+      "src/types/",
+      "src/utils/",
+      "src/styles/"
+    ],
+    "backend": [
+      "app/main.py",
+      "app/api/",
+      "app/core/",
+      "app/models/",
+      "app/schemas/",
+      "app/services/",
+      "app/services/chat/",
+      "app/services/agent/",
+      "app/services/rag/",
+      "app/services/career/",
+      "app/services/skills/",
+      "app/services/resume/",
+      "app/services/roadmap/",
+      "app/tools/",
+      "app/utils/"
+    ],
+    "data": [
+      "careers/",
+      "skills/",
+      "roles/",
+      "courses/",
+      "certifications/",
+      "roadmaps/"
+    ]
+  },
+  "implementation_rules_for_ai_development_ide": {
+    "highest_priority_rule": "Do not implement the entire PRD in one pass.",
+    "workflow": [
+      "Implement one phase.",
+      "Run the application.",
+      "Test the phase.",
+      "Fix errors.",
+      "Verify existing functionality.",
+      "Only then continue."
+    ],
+    "code_rules": [
+      "Inspect the existing repository before creating files.",
+      "Do not overwrite working code unnecessarily.",
+      "Prefer modular components.",
+      "Keep frontend and backend responsibilities separate.",
+      "Use typed schemas.",
+      "Use environment variables for secrets.",
+      "Do not duplicate business logic.",
+      "Do not place API calls directly throughout UI components.",
+      "Do not place career logic inside React components.",
+      "Do not put retrieval logic directly inside API route functions.",
+      "Do not put tool implementations inside the LLM prompt.",
+      "Keep tools independently testable.",
+      "Use clear naming.",
+      "Add comments only where the logic is non-obvious."
+    ],
+    "decision_rules": [
+      "Do not introduce a new dependency without a concrete reason.",
+      "Do not replace the selected stack without justification.",
+      "Do not add an ML model merely to make the project appear more advanced.",
+      "Do not use Kaggle unless a specific feature later requires a suitable dataset.",
+      "Do not introduce LangChain or LangGraph unless the architecture actually benefits from them.",
+      "Do not add authentication before core functionality is working.",
+      "Do not add live job scraping before the core product is complete.",
+      "Do not create visual components that do not serve a user task."
+    ],
+    "fallback_rule": "If an external API or service is unavailable, implement a clean internal interface so the provider can be replaced without changing the frontend."
+  },
+  "mvp_scope": {
+    "must_have": [
+      "Chat UI",
+      "Groq conversational AI",
+      "Career knowledge base",
+      "Hybrid RAG",
+      "Explainable career matching",
+      "Tool-calling agent",
+      "Resume upload",
+      "Resume extraction",
+      "Profile verification"
+    ],
+    "high_value_after_core": [
+      "Skill Health",
+      "Skill Evolution",
+      "Explore Careers",
+      "Career comparison",
+      "Roadmap"
+    ],
+    "future": [
+      "Persistent accounts",
+      "Live job-market signals",
+      "Automated knowledge refresh",
+      "Advanced ranking models",
+      "Personalized analytics",
+      "Continuous skill intelligence updates"
+    ]
+  },
+  "demo_persona": {
+    "branch": "CSE",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "interests": [
+      "Data Science",
+      "AI"
+    ],
+    "goal": "Get a technology role related to data and AI",
+    "expected_demo_flow": [
+      "Upload resume",
+      "Verify extracted Python and SQL skills",
+      "Ask which careers fit",
+      "Show multiple candidate careers",
+      "Explain top match",
+      "Show skill gaps",
+      "Show Skill Health",
+      "Show Skill Evolution",
+      "Explore Data Scientist career",
+      "Compare Data Analyst and Data Scientist",
+      "Generate roadmap",
+      "Ask a follow-up question"
+    ]
+  },
+  "final_success_criteria": {
+    "product": [
+      "A student can understand the product without instructions.",
+      "A student can begin with either chat, resume upload or career exploration.",
+      "A student can obtain useful career guidance in the first conversation.",
+      "Resume extraction reduces manual profile entry.",
+      "Users can verify extracted profile information.",
+      "Career recommendations have understandable reasoning.",
+      "Skill Health provides meaningful career-relative guidance.",
+      "Skill Evolution shows how existing skills can progress.",
+      "Explore Careers works independently.",
+      "Roadmaps provide actionable next steps."
+    ],
+    "technical": [
+      "React frontend works.",
+      "FastAPI backend works.",
+      "Groq integration works.",
+      "Hybrid RAG works.",
+      "Agent tools work.",
+      "Resume extraction works.",
+      "System handles API failures.",
+      "Secrets remain protected.",
+      "Architecture is modular.",
+      "Evaluation metrics are measurable."
+    ],
+    "ux": [
+      "ChatGPT-like interaction model.",
+      "Original visual identity.",
+      "Professional typography.",
+      "No generic AI visual clichés.",
+      "Clear information hierarchy.",
+      "Responsive design.",
+      "Accessible controls.",
+      "Consistent components across screens.",
+      "Minimal unnecessary decoration."
+    ],
+    "hackathon": [
+      "Problem understanding is demonstrable.",
+      "Architecture alternatives can be explained.",
+      "AI/ML usage is demonstrable.",
+      "RAG is demonstrable.",
+      "Agentic tool calling is demonstrable.",
+      "UI/UX is polished.",
+      "Source code is modular.",
+      "Evaluation methodology exists.",
+      "Deployment architecture exists.",
+      "Roadmap and future scalability are documented."
+    ]
+  }
+}

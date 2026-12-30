@@ -1,0 +1,255 @@
+﻿career_id,category,career_title,career_domain,branches,skills,interests,demand
+T001,Technical,Software Engineer,Technology,"CSE, IT, ECE","Programming, DSA, OOP, Git, SQL","Software Development, Problem Solving, Building Products",Very High
+T002,Technical,Frontend Developer,Technology,"CSE, IT, Design","HTML, CSS, JavaScript, React, Git","Web Development, UI, Creativity",High
+T003,Technical,Backend Developer,Technology,"CSE, IT, ECE","Python, Java, Node.js, APIs, SQL, Git","Backend Systems, APIs, Problem Solving",Growing
+T004,Technical,Full Stack Developer,Technology,"CSE, IT, ECE","HTML, CSS, JavaScript, React, Node.js, SQL","Web Development, Product Building",Very High
+T005,Technical,Mobile App Developer,Technology,"CSE, IT, ECE","Flutter, Dart, Kotlin, Firebase, REST APIs","Mobile Apps, Product Building, UI",Very High
+T006,Technical,Data Analyst,Data & Analytics,"CSE, IT, ECE, BBA, Statistics","SQL, Excel, Python, Power BI, Statistics","Analytics, Business, Data",Very High
+T007,Technical,Data Scientist,Data & Analytics,"CSE, IT, AI/DS, Mathematics, Statistics","Python, SQL, Statistics, Pandas, Machine Learning","Data Science, AI, Research",Growing
+T008,Technical,Business Intelligence Analyst,Data & Analytics,"CSE, IT, BBA, MBA","SQL, Power BI, Excel, Data Modeling","Business, Analytics, Dashboards",High
+T009,Technical,Machine Learning Engineer,AI & ML,"CSE, IT, AI/DS, ECE","Python, Statistics, Machine Learning, PyTorch, Git","AI, Automation, Mathematics",Very High
+T010,Technical,AI Engineer,AI & ML,"CSE, IT, AI/DS","Python, ML, Deep Learning, APIs, Docker","AI, Automation, Intelligent Systems",Very High
+T011,Technical,Generative AI Engineer,AI & ML,"CSE, IT, AI/DS","Python, LLMs, Prompt Engineering, RAG, APIs","Generative AI, NLP, Product Building",Very High
+T012,Technical,NLP Engineer,AI & ML,"CSE, IT, AI/DS","Python, NLP, Transformers, PyTorch, APIs","Language AI, Research, AI",Growing
+T013,Technical,Computer Vision Engineer,AI & ML,"CSE, IT, AI/DS, ECE","Python, OpenCV, PyTorch, Deep Learning","Computer Vision, Robotics, AI",High
+T014,Technical,MLOps Engineer,AI & ML,"CSE, IT, AI/DS","Python, Docker, Kubernetes, MLflow, CI/CD","ML Systems, Automation, Cloud",Very High
+T015,Technical,Cloud Engineer,Cloud & Infrastructure,"CSE, IT, ECE","AWS, Linux, Networking, Docker, Terraform","Cloud, Infrastructure, Systems",High
+T016,Technical,Cloud Solutions Architect,Cloud & Infrastructure,"CSE, IT, ECE","AWS, Azure, Networking, Architecture, Security","Cloud Architecture, Systems",High
+T017,Technical,DevOps Engineer,Cloud & Infrastructure,"CSE, IT","Linux, Git, Docker, Kubernetes, CI/CD","Automation, Infrastructure, Cloud",Growing
+T018,Technical,Site Reliability Engineer,Cloud & Infrastructure,"CSE, IT","Linux, Python, Kubernetes, Monitoring, Cloud","Reliability, Systems, Automation",Very High
+T019,Technical,Cybersecurity Analyst,Cybersecurity,"CSE, IT, ECE","Networking, Linux, SIEM, Security Fundamentals","Cybersecurity, Investigation, Networking",High
+T020,Technical,SOC Analyst,Cybersecurity,"CSE, IT","SIEM, Networking, Linux, Threat Detection","Security Monitoring, Investigation",Growing
+T021,Technical,Penetration Tester,Cybersecurity,"CSE, IT","Linux, Web Security, Burp Suite, OWASP, Networking","Ethical Hacking, Security",Very High
+T022,Technical,Security Engineer,Cybersecurity,"CSE, IT, ECE","Cloud Security, Networking, IAM, SIEM","Security, Systems, Risk",High
+T023,Technical,Application Security Engineer,Cybersecurity,"CSE, IT","OWASP, Secure Coding, SAST, DAST, APIs","Application Security, Coding",Growing
+T024,Technical,Network Engineer,Networking,"CSE, IT, ECE","TCP/IP, Routing, Switching, Linux, Firewalls","Networking, Infrastructure, Troubleshooting",Very High
+T025,Technical,Database Administrator,Data & Infrastructure,"CSE, IT","SQL, MySQL, PostgreSQL, Backup, Performance Tuning","Databases, Systems",Growing
+T026,Technical,Database Developer,Data & Infrastructure,"CSE, IT","SQL, PostgreSQL, MySQL, Stored Procedures","Databases, Programming",High
+T027,Technical,Data Engineer,Data & Analytics,"CSE, IT, ECE","Python, SQL, ETL, Spark, Airflow, Cloud","Data Pipelines, Big Data",High
+T028,Technical,Big Data Engineer,Data & Analytics,"CSE, IT","Spark, Hadoop, Python, SQL, Kafka","Big Data, Distributed Systems",Growing
+T029,Technical,ETL Developer,Data & Analytics,"CSE, IT","SQL, ETL, Python, Data Warehousing","Data Integration, Analytics",Very High
+T030,Technical,QA Automation Engineer,Software Quality,"CSE, IT","Selenium, Java, Python, API Testing, Git","Testing, Automation, Quality",Growing
+T031,Technical,Software Test Engineer,Software Quality,"CSE, IT","Manual Testing, SQL, API Testing, Jira","Testing, Quality, Problem Solving",High
+T032,Technical,Embedded Systems Engineer,Embedded & Electronics,"ECE, EEE, EIE, CSE","C, C++, Microcontrollers, RTOS","Embedded Systems, Electronics, Robotics",Growing
+T033,Technical,Firmware Engineer,Embedded & Electronics,"ECE, EEE","C, C++, RTOS, Microcontrollers","Firmware, Hardware, Systems",Growing
+T034,Technical,IoT Engineer,Embedded & Electronics,"ECE, EEE, CSE","Python, MQTT, Sensors, Arduino, Cloud","IoT, Hardware, Automation",High
+T035,Technical,Robotics Engineer,Robotics,"Mechanical, ECE, CSE, EEE","Python, C++, ROS, Control Systems","Robotics, Automation, AI",High
+T036,Technical,Game Developer,Creative Technology,"CSE, IT, Design","C#, Unity, Unreal, 3D Math","Games, Creativity, Programming",Growing
+T037,Technical,AR/VR Developer,Creative Technology,"CSE, IT, Design","Unity, C#, 3D Modeling, XR SDKs","AR/VR, Games, Immersive Tech",Growing
+T038,Technical,Blockchain Developer,Emerging Technology,"CSE, IT","Solidity, JavaScript, Web3, Cryptography","Blockchain, FinTech, Decentralization",High
+T039,Technical,Technical Support Engineer,IT Services,"CSE, IT, ECE","Linux, Networking, Troubleshooting, SQL","Problem Solving, IT Support",Growing
+T040,Technical,Systems Administrator,IT Infrastructure,"CSE, IT","Linux, Windows Server, Networking, Scripting","Systems, Infrastructure",Growing
+T041,Technical,Solutions Engineer,Technology,"CSE, IT, ECE","APIs, Cloud, SQL, Communication","Technology, Customer Solutions",Growing
+T042,Technical,SAP Technical Consultant,Enterprise Technology,"CSE, IT, BBA","SAP, ABAP, SQL, ERP","ERP, Business Systems",High
+T043,Technical,Digital Forensics Analyst,Cybersecurity,"CSE, IT","Digital Forensics, Linux, Networking, Investigation","Investigation, Cybersecurity",Very High
+T044,Technical,Threat Intelligence Analyst,Cybersecurity,"CSE, IT","Threat Intelligence, OSINT, SIEM, Networking","Cybersecurity, Research",High
+T045,Technical,Cloud Security Engineer,Cybersecurity,"CSE, IT","AWS, IAM, Cloud Security, Terraform","Cloud, Security",High
+T046,Technical,DevSecOps Engineer,Cybersecurity,"CSE, IT","CI/CD, Docker, Kubernetes, SAST, Cloud Security","Security, Automation, DevOps",High
+T047,Technical,Technical Writer,Technology,"CSE, IT, Any Engineering","Technical Writing, Documentation, Markdown, APIs","Writing, Technology, Communication",High
+T048,Technical,AI Product Engineer,AI & Product,"CSE, IT, AI/DS","Python, LLMs, APIs, Product Design","AI Products, Innovation",Growing
+T049,Technical,AI Research Scientist,AI & Research,"CSE, AI/DS, Mathematics","Python, Statistics, Deep Learning, Research","AI Research, Mathematics",High
+T050,Technical,Quantitative Developer,FinTech,"CSE, IT, Mathematics","Python, C++, Statistics, Algorithms","Finance, Mathematics, Programming",Growing
+T051,Technical,Financial Data Analyst,FinTech,"CSE, IT, Finance, Statistics","SQL, Python, Excel, Statistics","Finance, Analytics",High
+T052,Technical,Bioinformatics Analyst,Bioinformatics,"CSE, Biology, Biotechnology","Python, R, Statistics, Genomics","Biology, Data Science, Research",Growing
+T053,Technical,GIS Developer,Geospatial Technology,"CSE, IT, Geography","Python, GIS, SQL, JavaScript","Maps, Data, Technology",Growing
+T054,Technical,IT Business Analyst,IT Analysis,"CSE, IT, BBA, MBA","SQL, Requirements, Excel, Communication","Business, Technology, Analysis",High
+T055,Technical,Product Data Analyst,Product & Analytics,"CSE, IT, BBA","SQL, Python, A/B Testing, Product Analytics","Products, Data, Business",Very High
+T056,Technical,Technical Product Manager,Product Technology,"CSE, IT, MBA","Product Management, APIs, Agile, Communication","Products, Technology, Leadership",Very High
+T057,Technical,Solutions Architect,Architecture,"CSE, IT, ECE","Cloud, APIs, Architecture, Security","Architecture, Technology, Problem Solving",Very High
+T058,Technical,Python Developer,Software Development,"CSE, IT","Python, Django, Flask, SQL, APIs","Programming, Web Development",Very High
+T059,Technical,Java Developer,Software Development,"CSE, IT","Java, Spring Boot, SQL, REST APIs","Programming, Enterprise Software",High
+T060,Technical,C++ Developer,Software Development,"CSE, ECE","C++, DSA, Linux, Git","Systems, Programming",Growing
+T061,Technical,React Developer,Software Development,"CSE, IT","React, JavaScript, HTML, CSS, APIs","Web, UI, Programming",High
+T062,Technical,Node.js Developer,Software Development,"CSE, IT","Node.js, Express, JavaScript, SQL, APIs","Backend, Web",High
+T063,Technical,Flutter Developer,Mobile Development,"CSE, IT","Dart, Flutter, Firebase, REST APIs","Mobile, UI, Product Building",Growing
+T064,Technical,Android Developer,Mobile Development,"CSE, IT","Kotlin, Android SDK, Firebase, APIs","Mobile, Software",Very High
+T065,Technical,iOS Developer,Mobile Development,"CSE, IT","Swift, iOS SDK, SwiftUI, APIs","Mobile, UI",High
+T066,Technical,UX Engineer,Web & Design,"CSE, IT, Design","HTML, CSS, JavaScript, Figma, UX","UX, Frontend, Design",Growing
+T067,Technical,Technical Program Manager,Technology Management,"CSE, IT, MBA","Agile, Project Management, Communication, Technology","Technology, Leadership",High
+T068,Technical,IT Project Manager,IT Management,"CSE, IT, MBA","Agile, Scrum, Jira, Communication","Project Management, Technology",High
+T069,Technical,Scrum Master,Agile Management,"Any Engineering, IT, MBA","Scrum, Agile, Jira, Facilitation","Agile, Leadership, Teamwork",Growing
+T070,Technical,Observability Engineer,Cloud & Infrastructure,"CSE, IT","Prometheus, Grafana, OpenTelemetry, Kubernetes","Monitoring, Reliability",Very High
+T071,Technical,Recommendation Systems Engineer,AI & ML,"CSE, AI/DS","Python, ML, Recommender Systems, SQL","Personalization, AI, Data",High
+T072,Technical,Computer Graphics Engineer,Creative Technology,"CSE, IT","C++, OpenGL, Linear Algebra, 3D Math","Graphics, Games, Mathematics",Growing
+N001,Non-Technical,Business Analyst,Business & Management,"Any Engineering, BBA, BCom, MBA","Excel, Requirements Analysis, Communication, Power BI","Business, Analysis, Problem Solving",Very High
+N002,Non-Technical,Management Consultant,Business & Management,"Any Degree, MBA","Problem Solving, Excel, PowerPoint, Communication","Business Strategy, Problem Solving",Very High
+N003,Non-Technical,Marketing Manager,Marketing,"Any Degree, MBA, BBA","Marketing Strategy, Analytics, Communication, CRM","Marketing, Creativity, Business",Very High
+N004,Non-Technical,Digital Marketing Specialist,Marketing,"Any Degree, BBA, MBA","SEO, SEM, Social Media, Analytics, Content","Marketing, Social Media, Creativity",Growing
+N005,Non-Technical,SEO Specialist,Marketing,Any Degree,"SEO, Google Analytics, Keyword Research, Content","Digital Marketing, Search, Writing",Very High
+N006,Non-Technical,Content Strategist,Marketing & Content,Any Degree,"Content Strategy, SEO, Analytics, Writing","Writing, Marketing, Creativity",High
+N007,Non-Technical,Social Media Manager,Marketing,Any Degree,"Social Media, Content Planning, Analytics, Communication","Social Media, Creativity, Marketing",Growing
+N008,Non-Technical,Brand Manager,Marketing,"BBA, MBA, Any Degree","Brand Strategy, Market Research, Communication","Branding, Marketing, Creativity",Very High
+N009,Non-Technical,Market Research Analyst,Research & Business,"BBA, MBA, Statistics, Any Degree","Research, Excel, Statistics, Survey Design","Research, Business, Consumer Behavior",Very High
+N010,Non-Technical,Sales Manager,Sales,"Any Degree, BBA, MBA","Sales Strategy, CRM, Negotiation, Communication","Sales, Leadership, Business",Very High
+N011,Non-Technical,Business Development Executive,Sales,"Any Degree, BBA, MBA","Communication, Negotiation, CRM, Prospecting","Sales, Business, Networking",Growing
+N012,Non-Technical,Customer Success Manager,Customer Experience,"Any Degree, BBA, MBA","Communication, CRM, Problem Solving, Analytics","Customers, Relationship Building",High
+N013,Non-Technical,Human Resources Manager,Human Resources,"BBA, MBA, Any Degree","HR Policies, Recruitment, Communication, Analytics","People, Leadership, Organization",Very High
+N014,Non-Technical,Recruiter,Human Resources,"Any Degree, BBA, MBA","Sourcing, Interviewing, Communication, ATS","People, Recruitment, Communication",High
+N015,Non-Technical,Talent Acquisition Specialist,Human Resources,"Any Degree, MBA","Recruitment, Sourcing, LinkedIn, Communication","Recruitment, People",High
+N016,Non-Technical,Learning and Development Specialist,Human Resources,"Any Degree, MBA, Psychology","Training, Facilitation, Communication, Program Design","Learning, People, Training",High
+N017,Non-Technical,Financial Analyst,Finance,"BCom, BBA, MBA, Economics","Excel, Financial Modeling, Accounting, Power BI","Finance, Analysis, Business",Growing
+N018,Non-Technical,Investment Analyst,Finance,"BCom, BBA, MBA, Economics","Financial Modeling, Valuation, Excel, Research","Investing, Finance, Research",Growing
+N019,Non-Technical,Credit Analyst,Finance,"BCom, BBA, MBA, Economics","Credit Analysis, Excel, Financial Statements","Finance, Risk, Analysis",High
+N020,Non-Technical,Risk Analyst,Finance & Risk,"BCom, BBA, MBA, Statistics","Risk Analysis, Excel, Statistics, Reporting","Risk, Finance, Analysis",Growing
+N021,Non-Technical,Compliance Analyst,Finance & Compliance,"BCom, BBA, MBA, Law","Compliance, Documentation, Risk, Research","Compliance, Law, Finance",Growing
+N022,Non-Technical,Internal Auditor,Finance,"BCom, CA, MBA","Auditing, Accounting, Excel, Risk Assessment","Finance, Investigation, Compliance",Very High
+N023,Non-Technical,Tax Consultant,Finance,"BCom, CA, MBA","Taxation, Accounting, Research, Excel","Finance, Law, Business",High
+N024,Non-Technical,Accountant,Finance,"BCom, MCom, BBA","Accounting, Tally, Excel, GST, Financial Reporting","Finance, Numbers, Business",High
+N025,Non-Technical,Procurement Specialist,Operations,"Any Degree, BBA, MBA","Vendor Management, Negotiation, Excel, ERP","Operations, Negotiation, Business",Growing
+N026,Non-Technical,Supply Chain Analyst,Operations,"Engineering, BBA, MBA","Excel, Supply Chain, Forecasting, Analytics","Operations, Logistics, Data",Growing
+N027,Non-Technical,Logistics Coordinator,Operations,"Any Degree, BBA","Logistics, Coordination, Excel, ERP","Logistics, Organization",High
+N028,Non-Technical,Operations Manager,Operations,"Any Degree, MBA, Engineering","Operations Management, Excel, Leadership, KPI Analysis","Operations, Leadership",Very High
+N029,Non-Technical,Project Coordinator,Project Management,"Any Degree, MBA","Project Tracking, Excel, Jira, Communication","Organization, Projects, Teamwork",Growing
+N030,Non-Technical,Project Manager,Project Management,"Any Degree, MBA, Engineering","Project Management, Agile, Budgeting, Communication","Leadership, Planning, Business",Very High
+N031,Non-Technical,Program Manager,Project Management,"Any Degree, MBA, Engineering","Program Management, Stakeholder Management, Strategy","Leadership, Planning",Growing
+N032,Non-Technical,Product Manager,Product Management,"Any Degree, MBA, Engineering","Product Strategy, Roadmapping, User Research, Analytics","Products, Business, Problem Solving",High
+N033,Non-Technical,Product Owner,Product Management,"Any Degree, MBA, Engineering","Agile, Backlog Management, User Stories, Communication","Products, Agile, Business",Very High
+N034,Non-Technical,Business Operations Analyst,Operations,"Any Degree, BBA, MBA","Excel, Process Analysis, Reporting, Communication","Operations, Analysis",High
+N035,Non-Technical,Strategy Analyst,Strategy,"MBA, Economics, Any Degree","Market Research, Excel, PowerPoint, Strategy","Strategy, Research, Business",High
+N036,Non-Technical,Public Relations Specialist,Communications,"Any Degree, Mass Communication","PR, Media Relations, Writing, Communication","Media, Writing, Communication",High
+N037,Non-Technical,Copywriter,Content & Media,"Any Degree, Mass Communication","Copywriting, SEO, Storytelling, Editing","Writing, Creativity, Marketing",High
+N038,Non-Technical,Content Writer,Content & Media,"Any Degree, Mass Communication","Writing, Research, SEO, Editing","Writing, Research, Creativity",Growing
+N039,Non-Technical,Editor,Content & Media,"Any Degree, Journalism","Editing, Grammar, Research, Publishing","Writing, Language, Media",High
+N040,Non-Technical,Journalist,Media,"Journalism, Mass Communication, Any Degree","Reporting, Research, Writing, Interviewing","News, Writing, Research",High
+N041,Non-Technical,Video Producer,Media,"Any Degree, Media Studies","Video Production, Storytelling, Editing","Media, Creativity, Video",Growing
+N042,Non-Technical,Video Editor,Media,"Any Degree, Media Studies","Premiere Pro, DaVinci Resolve, Storytelling","Video, Creativity",High
+N043,Non-Technical,Photographer,Creative,Any Degree,"Photography, Lightroom, Composition, Editing","Photography, Creativity, Visual Arts",High
+N044,Non-Technical,Graphic Designer,Creative,"Design, Any Degree","Photoshop, Illustrator, Typography, Branding","Design, Creativity, Visual Arts",High
+N045,Non-Technical,Illustrator,Creative,"Design, Fine Arts","Illustration, Procreate, Composition, Visual Storytelling","Art, Creativity",Very High
+N046,Non-Technical,Art Director,Creative,"Design, Fine Arts, Any Degree","Creative Direction, Branding, Visual Design","Art, Leadership, Creativity",Growing
+N047,Non-Technical,Fashion Designer,Creative,Fashion Design,"Fashion Illustration, Pattern Making, Textiles","Fashion, Creativity, Design",Very High
+N048,Non-Technical,Interior Designer,Design,"Interior Design, Architecture","AutoCAD, SketchUp, Space Planning, Materials","Design, Architecture, Creativity",Growing
+N049,Non-Technical,Architect,Architecture,Architecture,"AutoCAD, Revit, Design, Building Systems","Architecture, Design, Creativity",Very High
+N050,Non-Technical,Urban Planner,Architecture & Planning,"Planning, Civil Engineering, Geography","GIS, Urban Planning, Research, Policy","Cities, Planning, Sustainability",Growing
+N051,Non-Technical,Event Manager,Events,"Any Degree, Hospitality, MBA","Event Planning, Vendor Management, Communication","Events, People, Creativity",High
+N052,Non-Technical,Hospitality Manager,Hospitality,"Hotel Management, MBA, Any Degree","Hospitality, Operations, Customer Service","Travel, People, Service",Very High
+N053,Non-Technical,Travel Consultant,Travel,"Any Degree, Travel & Tourism","Travel Planning, Sales, Communication","Travel, Culture, Customers",Growing
+N054,Non-Technical,Teacher,Education,"Education, Any Degree","Teaching, Lesson Planning, Communication, Assessment","Education, Helping People",High
+N055,Non-Technical,Instructional Designer,Education,"Education, Psychology, Any Degree","Instructional Design, LMS, Storyboarding, Communication","Learning, Design, Education",Very High
+N056,Non-Technical,Corporate Trainer,Education,"Any Degree, MBA, Education","Training, Facilitation, Presentation, Communication","Teaching, People, Learning",Growing
+N057,Non-Technical,Academic Counselor,Education,"Education, Psychology, Any Degree","Counseling, Communication, Student Support","Education, Helping People",High
+N058,Non-Technical,Career Counselor,Education & Counseling,"Psychology, Education, HR","Counseling, Career Assessment, Communication","Careers, People, Guidance",Very High
+N059,Non-Technical,Policy Analyst,Public Policy,"Political Science, Economics, Law, Any Degree","Policy Research, Writing, Data Analysis","Policy, Research, Society",Very High
+N060,Non-Technical,Public Administrator,Public Sector,"Public Administration, Any Degree","Administration, Policy, Communication","Government, Public Service",High
+N061,Non-Technical,Legal Assistant,Legal,"Law, Any Degree","Legal Research, Documentation, Case Management","Law, Research, Organization",Growing
+N062,Non-Technical,Paralegal,Legal,Law,"Legal Research, Documentation, Case Management","Law, Writing, Research",Very High
+N063,Non-Technical,Corporate Lawyer,Legal,Law,"Contract Law, Corporate Law, Negotiation","Law, Business, Negotiation",Growing
+N064,Non-Technical,Social Worker,Social Services,"Social Work, Psychology, Sociology","Counseling, Case Management, Communication","Helping People, Community",High
+N065,Non-Technical,Community Development Officer,Social Services,"Social Work, Sociology, Public Administration","Community Engagement, Project Management","Community, Development",Growing
+N066,Non-Technical,NGO Program Coordinator,Social Impact,"Any Degree, Social Work, MBA","Program Management, Fundraising, Communication","Social Impact, Community",Growing
+N067,Non-Technical,Fundraising Manager,Social Impact,"Any Degree, MBA","Fundraising, Donor Relations, Communication","Social Impact, Networking",High
+N068,Non-Technical,Healthcare Administrator,Healthcare Management,"Healthcare, MBA, Any Degree","Healthcare Operations, Excel, Communication","Healthcare, Management",Growing
+N069,Non-Technical,Hospital Operations Manager,Healthcare Management,"Healthcare, MBA","Operations, Quality, Communication","Healthcare, Leadership",Very High
+N070,Non-Technical,Medical Coder,Healthcare Operations,"Any Degree, Life Sciences","Medical Coding, ICD, Documentation","Healthcare, Detail Work",Very High
+N071,Non-Technical,Clinical Research Coordinator,Healthcare Research,"Life Sciences, Pharmacy, Biotechnology","Clinical Research, Documentation, Compliance","Healthcare, Research",High
+N072,Non-Technical,Research Coordinator,Research,"Any Degree, Psychology, Life Sciences","Research Methods, Documentation, Data Collection","Research, Analysis",Growing
+N073,Non-Technical,Survey Researcher,Research,"Statistics, Economics, Sociology, Any Degree","Survey Design, Statistics, Research","Research, Data, Society",Growing
+N074,Non-Technical,Economist,Economics,"Economics, Statistics, MBA","Econometrics, Statistics, Research","Economics, Research, Policy",Growing
+N075,Non-Technical,Actuary,Finance & Risk,"Mathematics, Statistics, Economics","Probability, Statistics, Risk Modeling","Mathematics, Finance, Risk",Growing
+N076,Non-Technical,Statistician,Data & Research,"Statistics, Mathematics, Data Science","Statistics, R, Python, Research","Statistics, Research, Data",Very High
+N077,Non-Technical,Operations Research Analyst,Analytics,"Mathematics, Engineering, Economics","Optimization, Statistics, Excel, Python","Optimization, Mathematics, Business",Growing
+N078,Non-Technical,Quality Manager,Operations,"Engineering, MBA","Quality Management, Auditing, Six Sigma","Quality, Process Improvement",Very High
+N079,Non-Technical,Lean Six Sigma Specialist,Operations,"Engineering, MBA","Lean, Six Sigma, Process Mapping, Analytics","Process Improvement, Operations",High
+N080,Non-Technical,Safety Manager,Operations,"Engineering, Safety, Any Degree","Safety Management, Risk Assessment, Compliance","Safety, Operations",High
+N081,Non-Technical,Environmental Consultant,Environment,"Environmental Science, Engineering","Environmental Assessment, GIS, Compliance","Environment, Sustainability",High
+N082,Non-Technical,Sustainability Manager,Sustainability,"Engineering, Environmental Science, MBA","ESG, Sustainability Reporting, Project Management","Sustainability, Business",High
+N083,Non-Technical,ESG Analyst,Sustainability & Finance,"Finance, Economics, MBA, Environmental Science","ESG Reporting, Excel, Research","Sustainability, Finance, Research",High
+N084,Non-Technical,Renewable Energy Consultant,Energy,"Engineering, Environmental Science, MBA","Energy Analysis, Project Management, Sustainability","Energy, Sustainability",High
+N085,Non-Technical,Real Estate Analyst,Real Estate,"BBA, MBA, Economics, Civil","Excel, Financial Modeling, Market Research","Real Estate, Finance",High
+N086,Non-Technical,Property Manager,Real Estate,"Any Degree, MBA","Property Operations, Customer Service, Budgeting","Real Estate, Operations",Very High
+N087,Non-Technical,People Analytics Specialist,HR Analytics,"HR, BBA, MBA, Statistics","Excel, Power BI, HR Analytics, SQL","People, Data, HR",Growing
+N088,Non-Technical,Employee Relations Specialist,Human Resources,"HR, Psychology, MBA","Employee Relations, Communication, HR Policy","People, Communication",High
+N089,Non-Technical,Change Management Consultant,Management,"MBA, Psychology, Any Degree","Change Management, Communication, Stakeholder Management","Change, Leadership, Business",Growing
+N090,Non-Technical,Process Improvement Consultant,Management,"Engineering, MBA","Lean, Six Sigma, Process Mapping, Analytics","Optimization, Business",Very High
+N091,Non-Technical,Customer Experience Analyst,Customer Experience,"BBA, MBA, Any Degree","Customer Analytics, Excel, Survey Research","Customers, Data, Service",Very High
+N092,Non-Technical,Customer Experience Manager,Customer Experience,"Any Degree, MBA","Customer Journey, Service Design, Analytics","Customers, Leadership",Growing
+N093,Non-Technical,Retail Manager,Retail,"Any Degree, BBA, MBA","Retail Operations, Inventory, Sales, Leadership","Retail, Customers, Business",High
+N094,Non-Technical,E-commerce Manager,E-commerce,"BBA, MBA, Any Degree","E-commerce, Analytics, SEO, CRM","E-commerce, Marketing, Business",Growing
+N095,Non-Technical,Product Marketing Manager,Marketing,"MBA, BBA, Any Degree","Product Marketing, Positioning, Research, Communication","Products, Marketing",Very High
+N096,Non-Technical,Market Intelligence Analyst,Research & Strategy,"MBA, Economics, Any Degree","Market Research, Excel, Competitive Analysis","Strategy, Research, Business",Very High
+N097,Non-Technical,Proposal Manager,Business Development,"Any Degree, MBA","Proposal Writing, Project Coordination, Communication","Writing, Business, Coordination",Growing
+N098,Non-Technical,Partnerships Manager,Business Development,"Any Degree, MBA","Negotiation, Partnerships, Communication, Strategy","Business, Networking",Very High
+N099,Non-Technical,Wealth Manager,Finance,"Finance, BBA, MBA","Investment Planning, Financial Products, Communication","Finance, Customers",High
+N100,Non-Technical,Financial Planner,Finance,"Finance, BBA, MBA","Financial Planning, Investments, Excel","Finance, Helping People",Very High
+N101,Non-Technical,Insurance Underwriter,Insurance,"Finance, Economics, Any Degree","Risk Assessment, Insurance, Excel","Risk, Finance",High
+N102,Non-Technical,Claims Manager,Insurance,"Any Degree, Finance","Claims, Customer Service, Risk, Documentation","Insurance, Operations",Growing
+N103,Non-Technical,Credit Risk Manager,Finance & Risk,"Finance, MBA, Economics","Credit Risk, Financial Analysis, Risk Modeling","Finance, Risk",High
+N104,Non-Technical,Treasury Analyst,Finance,"Finance, BCom, MBA","Cash Management, Excel, Financial Analysis","Finance, Analysis",Growing
+N105,Non-Technical,Management Accountant,Finance,"BCom, MCom, MBA","Management Accounting, Budgeting, Excel","Finance, Business",Very High
+N106,Non-Technical,Cost Accountant,Finance,"BCom, CMA","Cost Accounting, Budgeting, Analysis","Finance, Manufacturing",Growing
+N107,Non-Technical,Supply Chain Manager,Operations,"Engineering, BBA, MBA","Supply Chain, Forecasting, Procurement, Analytics","Operations, Logistics",Very High
+N108,Non-Technical,Inventory Manager,Operations,"Any Degree, BBA, MBA","Inventory, Excel, ERP, Forecasting","Operations, Logistics",Very High
+N109,Non-Technical,Warehouse Manager,Operations,"Any Degree, BBA, MBA","Warehouse Operations, Inventory, Leadership","Logistics, Operations",High
+N110,Non-Technical,Demand Planner,Supply Chain,"Engineering, BBA, MBA, Statistics","Forecasting, Excel, Supply Chain Analytics","Data, Operations, Planning",Growing
+N111,Non-Technical,Production Planner,Manufacturing,"Engineering, MBA","Production Planning, ERP, Excel","Manufacturing, Planning",High
+N112,Non-Technical,Production Manager,Manufacturing,"Mechanical, Industrial, Production Engineering","Operations, Lean, Quality, Leadership","Manufacturing, Leadership",Very High
+N113,Non-Technical,Industrial Engineer,Manufacturing,"Industrial, Mechanical Engineering","Lean, Process Engineering, Optimization","Manufacturing, Optimization",Very High
+N114,Non-Technical,Mechanical Design Engineer,Engineering,Mechanical Engineering,"CAD, SolidWorks, GD&T, Design","Engineering, Design",Growing
+N115,Non-Technical,Civil Project Manager,Engineering,"Civil Engineering, MBA","Project Management, AutoCAD, Construction","Construction, Leadership",High
+N116,Non-Technical,Construction Manager,Engineering,"Civil Engineering, MBA","Construction Management, Planning, Safety","Construction, Operations",Very High
+N117,Non-Technical,Quantity Surveyor,Construction,Civil Engineering,"Quantity Surveying, Cost Estimation, Excel","Construction, Finance",Growing
+N118,Non-Technical,Environmental Planner,Environment,"Environmental Science, Planning","Environmental Assessment, GIS, Policy","Environment, Planning",Growing
+N119,Non-Technical,Agribusiness Manager,Agriculture,"Agriculture, MBA, BBA","Agribusiness, Supply Chain, Marketing","Agriculture, Business",Very High
+N120,Non-Technical,Agricultural Extension Officer,Agriculture,Agriculture,"Agricultural Practices, Communication, Training","Agriculture, Community",Growing
+N121,Non-Technical,Food Safety Officer,Food & Healthcare,"Food Technology, Microbiology","Food Safety, HACCP, Compliance","Food, Safety, Science",High
+N122,Non-Technical,Nutritionist,Healthcare,"Nutrition, Food Science","Nutrition, Counseling, Diet Planning","Health, Food, Helping People",High
+N123,Non-Technical,Fitness Trainer,Health & Wellness,"Any Degree, Fitness Certification","Exercise Science, Coaching, Communication","Fitness, Health, Coaching",Growing
+N124,Non-Technical,Wellness Coach,Health & Wellness,"Any Degree, Psychology, Health Sciences","Coaching, Communication, Wellness Planning","Health, Helping People",Growing
+N125,Non-Technical,Psychologist,Healthcare & Counseling,Psychology,"Counseling, Assessment, Research","Psychology, Helping People",Growing
+N126,Non-Technical,Counselor,Healthcare & Counseling,"Psychology, Counseling, Social Work","Counseling, Communication, Active Listening","Helping People, Psychology",Growing
+N127,Non-Technical,Pharmacist,Healthcare,Pharmacy,"Pharmacology, Patient Counseling, Medication Safety","Healthcare, Science",High
+N128,Non-Technical,Medical Writer,Healthcare Content,"Life Sciences, Pharmacy, Medicine","Medical Writing, Research, Editing","Healthcare, Writing",High
+N129,Non-Technical,Science Writer,Content & Research,"Science, Journalism, Any Degree","Science Communication, Writing, Research","Science, Writing",Very High
+N130,Non-Technical,Research Assistant,Research,"Any Degree, Science, Social Science","Research Methods, Data Collection, Documentation","Research, Learning",Very High
+N131,Non-Technical,Librarian,Information Services,"Library Science, Any Degree","Cataloging, Research, Information Management","Books, Research, Education",Very High
+N132,Non-Technical,Archivist,Information Services,"History, Library Science","Archiving, Documentation, Research","History, Information",High
+N133,Non-Technical,Museum Curator,Culture & Arts,"History, Art, Museum Studies","Curation, Research, Exhibition Planning","Art, History, Culture",High
+N134,Non-Technical,Translator,Language Services,"Languages, Linguistics, Any Degree","Translation, Editing, Language Proficiency","Languages, Culture",High
+N135,Non-Technical,Interpreter,Language Services,"Languages, Linguistics","Interpretation, Communication, Cultural Awareness","Languages, Communication",High
+N136,Non-Technical,Customer Service Representative,Customer Experience,Any Degree,"Communication, CRM, Problem Solving","Customers, Communication",High
+N137,Non-Technical,Office Administrator,Administration,Any Degree,"MS Office, Organization, Communication","Administration, Organization",Growing
+N138,Non-Technical,Executive Assistant,Administration,Any Degree,"Scheduling, Communication, MS Office, Organization","Organization, Leadership",High
+N139,Non-Technical,Records Manager,Information Management,Any Degree,"Records Management, Documentation, Compliance","Organization, Information",Growing
+N140,Non-Technical,Quality Assurance Manager,Quality Management,"Engineering, MBA","Quality Systems, Auditing, Six Sigma","Quality, Process Improvement",High
+N141,Non-Technical,Regulatory Affairs Specialist,Compliance,"Pharmacy, Life Sciences, Engineering","Regulatory Affairs, Documentation, Compliance","Compliance, Healthcare",Growing
+N142,Non-Technical,Health and Safety Officer,Safety,"Engineering, Safety, Any Degree","Safety Management, Risk Assessment, Compliance","Safety, People",Growing
+N143,Non-Technical,Education Program Manager,Education,"Education, MBA","Program Management, Education, Communication","Education, Leadership",High
+N144,Non-Technical,Admissions Counselor,Education,Any Degree,"Counseling, Communication, Student Support","Education, People",Growing
+N145,Non-Technical,Student Success Manager,Education,"Any Degree, Education, MBA","Student Support, Communication, Analytics","Education, Helping People",Very High
+N146,Non-Technical,Grant Writer,Nonprofit,"Any Degree, Journalism, Social Sciences","Grant Writing, Research, Communication","Writing, Social Impact",High
+N147,Non-Technical,Program Officer,Nonprofit,"Any Degree, MBA, Social Work","Program Management, Reporting, Communication","Social Impact, Development",Very High
+N148,Non-Technical,Monitoring and Evaluation Officer,Nonprofit & Research,"Statistics, Social Sciences, Any Degree","Monitoring, Evaluation, Excel, Research","Social Impact, Data",High
+N149,Non-Technical,Development Economist,Economics,"Economics, Statistics, Public Policy","Econometrics, Research, Policy","Economics, Development",High
+N150,Non-Technical,Policy Researcher,Public Policy,"Political Science, Economics, Law","Research, Policy Analysis, Writing","Policy, Research",Growing
+N151,Non-Technical,International Relations Analyst,Public Policy,"International Relations, Political Science","Research, Policy Analysis, Communication","Global Affairs, Research",High
+N152,Non-Technical,Sustainability Consultant,Sustainability,"Engineering, Environmental Science, MBA","Sustainability Strategy, ESG, Research","Sustainability, Consulting",Growing
+N153,Non-Technical,Carbon Accounting Analyst,Sustainability,"Finance, Environmental Science, Engineering","Carbon Accounting, Excel, ESG","Climate, Finance, Data",Very High
+N154,Non-Technical,Renewable Energy Analyst,Energy,"Engineering, Economics, Environmental Science","Energy Analysis, Excel, Research","Energy, Sustainability",High
+N155,Non-Technical,Real Estate Consultant,Real Estate,"BBA, MBA, Civil","Market Research, Sales, Negotiation","Real Estate, Business",Growing
+N156,Non-Technical,Property Analyst,Real Estate,"Finance, Economics, BBA","Excel, Market Research, Financial Analysis","Real Estate, Finance",Very High
+N157,Non-Technical,Facility Manager,Facilities,"Engineering, MBA","Facility Management, Vendor Management, Operations","Facilities, Operations",High
+N158,Non-Technical,Entrepreneur,Business,Any Degree,"Business Planning, Sales, Finance, Leadership","Entrepreneurship, Innovation",Very High
+N159,Non-Technical,Startup Operations Manager,Startup Management,"Any Degree, MBA","Operations, Analytics, Communication","Startups, Business",High
+N160,Non-Technical,Venture Capital Analyst,Finance,"Finance, MBA, Economics","Financial Modeling, Market Research, Valuation","Startups, Investing",High
+N161,Non-Technical,Investor Relations Specialist,Finance,"Finance, MBA","Financial Communication, Reporting, Investor Relations","Finance, Communication",High
+N162,Non-Technical,Community Manager,Community,Any Degree,"Community Building, Social Media, Communication","Community, Networking",Growing
+N163,Non-Technical,Client Relationship Manager,Business,"Any Degree, MBA","CRM, Communication, Negotiation","Customers, Business",Growing
+N164,Non-Technical,Key Account Manager,Sales,"Any Degree, MBA","Account Management, Negotiation, CRM","Customers, Sales",Growing
+N165,Non-Technical,Inside Sales Specialist,Sales,Any Degree,"Sales, CRM, Communication","Sales, Communication",High
+N166,Non-Technical,Sales Operations Analyst,Sales Analytics,"BBA, MBA, Any Degree","Excel, CRM, Sales Analytics","Sales, Data, Operations",Very High
+N167,Non-Technical,Revenue Operations Analyst,Business Operations,"BBA, MBA, Any Degree","CRM, SQL, Excel, Analytics","Revenue, Data, Business",Very High
+N168,Non-Technical,Pricing Analyst,Business Analytics,"Finance, Economics, MBA","Excel, Pricing, Statistics, Market Research","Pricing, Analytics, Business",Very High
+N169,Non-Technical,Demand Generation Manager,Marketing,"BBA, MBA","Digital Marketing, CRM, Analytics","Marketing, Growth, Business",Very High
+N170,Non-Technical,Email Marketing Specialist,Marketing,Any Degree,"Email Marketing, CRM, Copywriting, Analytics","Marketing, Writing",Very High
+N171,Non-Technical,Performance Marketing Specialist,Marketing,"Any Degree, BBA, MBA","Google Ads, Meta Ads, Analytics, Excel","Marketing, Data, Growth",Very High
+N172,Non-Technical,Influencer Marketing Manager,Marketing,Any Degree,"Influencer Relations, Social Media, Negotiation","Marketing, Social Media",High
+N173,Non-Technical,Product Designer,Design & Product,"Design, CSE, Any Degree","Figma, UX Research, Prototyping, Design Systems","Design, Products, Creativity",Very High
+N174,Non-Technical,UX Researcher,Design,"Design, Psychology, Any Degree","User Research, Interviews, Usability Testing","Research, Users, Design",Growing
+N175,Non-Technical,Service Designer,Design,"Design, Any Degree","Service Design, User Research, Journey Mapping","Design, Services, Research",High
+N176,Non-Technical,Visual Designer,Design,"Design, Fine Arts","Typography, Branding, Figma, Adobe","Visual Arts, Creativity",Very High
+N177,Non-Technical,Motion Designer,Design,"Design, Media","After Effects, Motion Graphics, Storytelling","Animation, Creativity",High
+N178,Non-Technical,3D Designer,Design,"Design, Architecture","Blender, 3D Modeling, Rendering","3D, Design, Creativity",Very High
+N179,Non-Technical,Content Producer,Media,"Any Degree, Media","Content Planning, Writing, Video, Social Media","Media, Creativity",Growing
+N180,Non-Technical,Podcast Producer,Media,Any Degree,"Audio Editing, Storytelling, Production","Audio, Storytelling",High
+N181,Non-Technical,Broadcast Producer,Media,"Mass Communication, Journalism","Broadcast Production, Coordination, Editing","Media, News",Growing
+N182,Non-Technical,Creative Producer,Media,"Any Degree, Design","Creative Production, Project Management, Storytelling","Creativity, Media",High

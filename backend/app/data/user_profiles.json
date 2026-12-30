@@ -1,0 +1,2310 @@
+{
+  "934c3095-33d0-4953-a438-cff591179cc7": {
+    "user_id": "934c3095-33d0-4953-a438-cff591179cc7",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [
+      "Pandas"
+    ],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:39:29.296455"
+  },
+  "skill_user_10a8f5": {
+    "user_id": "skill_user_10a8f5",
+    "department": "Computer Science Engineering",
+    "skills": [],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:52.853416"
+  },
+  "road_user_e7fe94": {
+    "user_id": "road_user_e7fe94",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:52.936888"
+  },
+  "road_skill_user_803797": {
+    "user_id": "road_skill_user_803797",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:52.988633"
+  },
+  "dev_user_default": {
+    "user_id": "dev_user_default",
+    "department": "CSE",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "ui-ux-designer",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "ai-engineer": [
+        1
+      ],
+      "cybersecurity-analyst": [
+        1
+      ],
+      "cloud-engineer": [],
+      "web-developer": [
+        1
+      ],
+      "ui-ux-designer": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.544100"
+  },
+  "iso_user_6cc14f": {
+    "user_id": "iso_user_6cc14f",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-analyst": [
+        1
+      ],
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.174012"
+  },
+  "rev_user_762334": {
+    "user_id": "rev_user_762334",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.254138"
+  },
+  "skill_indep_6afecc": {
+    "user_id": "skill_indep_6afecc",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python"
+    ],
+    "developing_skills": [
+      "Pandas"
+    ],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.371153"
+  },
+  "road_user_a_3335f7": {
+    "user_id": "road_user_a_3335f7",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.421584"
+  },
+  "road_user_b_c0ce43": {
+    "user_id": "road_user_b_c0ce43",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.474163"
+  },
+  "iso_per_user_014b01": {
+    "user_id": "iso_per_user_014b01",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.532038"
+  },
+  "iso_cross_user_308e5b": {
+    "user_id": "iso_cross_user_308e5b",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ],
+      "data-analyst": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.619495"
+  },
+  "iso_b_a_user_4e0d9e": {
+    "user_id": "iso_b_a_user_4e0d9e",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-analyst": [],
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.696739"
+  },
+  "uncheck_user_e0f7a9": {
+    "user_id": "uncheck_user_e0f7a9",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.779202"
+  },
+  "clear_user_4f1b4f": {
+    "user_id": "clear_user_4f1b4f",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "software-developer",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "software-developer": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.873309"
+  },
+  "iso_user_a_ea9ef3": {
+    "user_id": "iso_user_a_ea9ef3",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.926563"
+  },
+  "iso_user_b_33eef8": {
+    "user_id": "iso_user_b_33eef8",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:53.981168"
+  },
+  "gate_user_52015a": {
+    "user_id": "gate_user_52015a",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.091389"
+  },
+  "gate3_user_24d509": {
+    "user_id": "gate3_user_24d509",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.158633"
+  },
+  "unlock2_user_f417cb": {
+    "user_id": "unlock2_user_f417cb",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.229153"
+  },
+  "unlock3_user_7754eb": {
+    "user_id": "unlock3_user_7754eb",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.282979"
+  },
+  "inval_user_c18d90": {
+    "user_id": "inval_user_c18d90",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.380582"
+  },
+  "reload_gate_4bc98b": {
+    "user_id": "reload_gate_4bc98b",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.432731"
+  },
+  "iso_gate_4f8d5d": {
+    "user_id": "iso_gate_4f8d5d",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ],
+      "data-analyst": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.517580"
+  },
+  "no_skill_change_ad5964": {
+    "user_id": "no_skill_change_ad5964",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python"
+    ],
+    "developing_skills": [
+      "Pandas"
+    ],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2,
+      3
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2,
+        3
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:54.600963"
+  },
+  "test_user_58_1": {
+    "user_id": "test_user_58_1",
+    "department": "Information Technology",
+    "skills": [
+      "Python",
+      "SQL",
+      "Machine Learning"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "AI",
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.164151"
+  },
+  "test_user_58_2": {
+    "user_id": "test_user_58_2",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Java",
+      "C++",
+      "Docker"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Cybersecurity",
+      "Cloud Computing"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.238858"
+  },
+  "test_user_58_3": {
+    "user_id": "test_user_58_3",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.317624"
+  },
+  "user_a_58": {
+    "user_id": "user_a_58",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [
+      "data-scientist"
+    ],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.350779"
+  },
+  "user_b_58": {
+    "user_id": "user_b_58",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:55.036714"
+  },
+  "test_user_58_4": {
+    "user_id": "test_user_58_4",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [
+      "ai-engineer"
+    ],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.392298"
+  },
+  "user_a_440a20": {
+    "user_id": "user_a_440a20",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "PyTorch"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "ai-engineer",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:55.319617"
+  },
+  "user_b_6c9fed": {
+    "user_id": "user_b_6c9fed",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:55.296937"
+  },
+  "comp_user_e40e30": {
+    "user_id": "comp_user_e40e30",
+    "department": "Computer Science Engineering",
+    "skills": [],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:55.372938"
+  },
+  "roadmap_user_a68634": {
+    "user_id": "roadmap_user_a68634",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:51:56.120954"
+  },
+  "skill_user_216b5e": {
+    "user_id": "skill_user_216b5e",
+    "department": "Computer Science Engineering",
+    "skills": [],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:18.595336"
+  },
+  "road_user_0bf7b0": {
+    "user_id": "road_user_0bf7b0",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:18.718327"
+  },
+  "road_skill_user_7c89e0": {
+    "user_id": "road_skill_user_7c89e0",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:18.823477"
+  },
+  "iso_user_72e42e": {
+    "user_id": "iso_user_72e42e",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-analyst": [
+        1
+      ],
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.055697"
+  },
+  "rev_user_d3ecc2": {
+    "user_id": "rev_user_d3ecc2",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.170551"
+  },
+  "skill_indep_b52d61": {
+    "user_id": "skill_indep_b52d61",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python"
+    ],
+    "developing_skills": [
+      "Pandas"
+    ],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.319513"
+  },
+  "road_user_a_021f7e": {
+    "user_id": "road_user_a_021f7e",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.386895"
+  },
+  "road_user_b_9fc8ea": {
+    "user_id": "road_user_b_9fc8ea",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.454031"
+  },
+  "iso_per_user_bd61ff": {
+    "user_id": "iso_per_user_bd61ff",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.529108"
+  },
+  "iso_cross_user_97509e": {
+    "user_id": "iso_cross_user_97509e",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ],
+      "data-analyst": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.649456"
+  },
+  "iso_b_a_user_e37a02": {
+    "user_id": "iso_b_a_user_e37a02",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-analyst": [],
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.769244"
+  },
+  "uncheck_user_eb30b2": {
+    "user_id": "uncheck_user_eb30b2",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:19.888609"
+  },
+  "clear_user_fdbd28": {
+    "user_id": "clear_user_fdbd28",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "software-developer",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "software-developer": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.001764"
+  },
+  "iso_user_a_bab307": {
+    "user_id": "iso_user_a_bab307",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.069339"
+  },
+  "iso_user_b_642374": {
+    "user_id": "iso_user_b_642374",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.135187"
+  },
+  "gate_user_0848f9": {
+    "user_id": "gate_user_0848f9",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.235663"
+  },
+  "gate3_user_db608e": {
+    "user_id": "gate3_user_db608e",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.310860"
+  },
+  "unlock2_user_364479": {
+    "user_id": "unlock2_user_364479",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.390961"
+  },
+  "unlock3_user_58e217": {
+    "user_id": "unlock3_user_58e217",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.466943"
+  },
+  "inval_user_ec0a2a": {
+    "user_id": "inval_user_ec0a2a",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.578709"
+  },
+  "reload_gate_2e9aa0": {
+    "user_id": "reload_gate_2e9aa0",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.650639"
+  },
+  "iso_gate_411cfa": {
+    "user_id": "iso_gate_411cfa",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ],
+      "data-analyst": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.761265"
+  },
+  "no_skill_change_6c4403": {
+    "user_id": "no_skill_change_6c4403",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python"
+    ],
+    "developing_skills": [
+      "Pandas"
+    ],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2,
+      3
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2,
+        3
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:20.859004"
+  },
+  "user_a_cd9e8d": {
+    "user_id": "user_a_cd9e8d",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "PyTorch"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "ai-engineer",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:22.353150"
+  },
+  "user_b_4acc49": {
+    "user_id": "user_b_4acc49",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:22.323779"
+  },
+  "comp_user_8452a2": {
+    "user_id": "comp_user_8452a2",
+    "department": "Computer Science Engineering",
+    "skills": [],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:22.424696"
+  },
+  "roadmap_user_07efee": {
+    "user_id": "roadmap_user_07efee",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:22.510355"
+  },
+  "skill_user_9adc9e": {
+    "user_id": "skill_user_9adc9e",
+    "department": "Computer Science Engineering",
+    "skills": [],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:59.802518"
+  },
+  "road_user_ea61a2": {
+    "user_id": "road_user_ea61a2",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:59.906677"
+  },
+  "road_skill_user_a23bdb": {
+    "user_id": "road_skill_user_a23bdb",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:52:59.963987"
+  },
+  "iso_user_cf0126": {
+    "user_id": "iso_user_cf0126",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-analyst": [
+        1
+      ],
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.182374"
+  },
+  "rev_user_8b5f62": {
+    "user_id": "rev_user_8b5f62",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.278916"
+  },
+  "skill_indep_a24883": {
+    "user_id": "skill_indep_a24883",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python"
+    ],
+    "developing_skills": [
+      "Pandas"
+    ],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.426421"
+  },
+  "road_user_a_0d685c": {
+    "user_id": "road_user_a_0d685c",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.486088"
+  },
+  "road_user_b_17c252": {
+    "user_id": "road_user_b_17c252",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.545547"
+  },
+  "iso_per_user_91e70d": {
+    "user_id": "iso_per_user_91e70d",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.606794"
+  },
+  "iso_cross_user_175ccc": {
+    "user_id": "iso_cross_user_175ccc",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ],
+      "data-analyst": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.709338"
+  },
+  "iso_b_a_user_c3d39a": {
+    "user_id": "iso_b_a_user_c3d39a",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-analyst": [],
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.806530"
+  },
+  "uncheck_user_99ca69": {
+    "user_id": "uncheck_user_99ca69",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:00.910654"
+  },
+  "clear_user_86e83f": {
+    "user_id": "clear_user_86e83f",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "software-developer",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "software-developer": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.010851"
+  },
+  "iso_user_a_563419": {
+    "user_id": "iso_user_a_563419",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.072885"
+  },
+  "iso_user_b_8890cf": {
+    "user_id": "iso_user_b_8890cf",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.143263"
+  },
+  "gate_user_9fd788": {
+    "user_id": "gate_user_9fd788",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.224021"
+  },
+  "gate3_user_f32dfb": {
+    "user_id": "gate3_user_f32dfb",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.288617"
+  },
+  "unlock2_user_9399e2": {
+    "user_id": "unlock2_user_9399e2",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.364393"
+  },
+  "unlock3_user_d3fae5": {
+    "user_id": "unlock3_user_d3fae5",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.444582"
+  },
+  "inval_user_a7ab97": {
+    "user_id": "inval_user_a7ab97",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.577080"
+  },
+  "reload_gate_1fa881": {
+    "user_id": "reload_gate_1fa881",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.658561"
+  },
+  "iso_gate_fa97c4": {
+    "user_id": "iso_gate_fa97c4",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-analyst",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2
+      ],
+      "data-analyst": []
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.776875"
+  },
+  "no_skill_change_3e0ac6": {
+    "user_id": "no_skill_change_3e0ac6",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python"
+    ],
+    "developing_skills": [
+      "Pandas"
+    ],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1,
+      2,
+      3
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1,
+        2,
+        3
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:01.894458"
+  },
+  "user_a_6d72be": {
+    "user_id": "user_a_6d72be",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "PyTorch"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "ai-engineer",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.667291"
+  },
+  "user_b_7ee690": {
+    "user_id": "user_b_7ee690",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.636412"
+  },
+  "comp_user_4c7a72": {
+    "user_id": "comp_user_4c7a72",
+    "department": "Computer Science Engineering",
+    "skills": [],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [],
+    "completed_milestones_by_career": {},
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.736718"
+  },
+  "roadmap_user_4de1ef": {
+    "user_id": "roadmap_user_4de1ef",
+    "department": "Computer Science Engineering",
+    "skills": [
+      "Python",
+      "SQL"
+    ],
+    "developing_skills": [],
+    "interests": [
+      "Data Science"
+    ],
+    "career_goals": [
+      "Data Scientist"
+    ],
+    "experience_level": "Student",
+    "target_career_id": "data-scientist",
+    "saved_career_ids": [],
+    "completed_milestones": [
+      1
+    ],
+    "completed_milestones_by_career": {
+      "data-scientist": [
+        1
+      ]
+    },
+    "completed_projects": [],
+    "updated_at": "2026-08-17T04:53:02.816179"
+  }
+}
